@@ -11,4 +11,4 @@ Looking at very well documented Github Wikis, for example [Snowplow](https://git
 
 ### Name Spacing
 
-**Learning Another Language** -> Language-Learning-[name of page]
+**Learning Another Language** -> Language-Learning-[*name of page*]
