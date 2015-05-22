@@ -6,6 +6,9 @@ Welcome fellow Node Callbacks. Javascript has come a long way since its introduc
 
 ## Node.js
 
+* [NodeJS Learning](https://github.com/sergtitov/NodeJS-Learning)
+* [Joyent NodeJS Resources](https://github.com/joyent/node/wiki/Resources)
+
 ## AngularJS
 
 * The motherload of all resources about AngularJS. [AngularJS Learning](https://github.com/jmcunningham/AngularJS-Learning)
@@ -13,3 +16,7 @@ Welcome fellow Node Callbacks. Javascript has come a long way since its introduc
 ## EmberJS
 
 ## Meteor
+
+# Javascript Videos
+
+* [Talks For Every Javascript Developer curated by Angelina Fabbro](https://www.youtube.com/playlist?list=PLseEp7p6Ewia6RT5Ngz8yk-t-jAZvA-8N). A great collection of Javascript videos for anyone starting out as a Javascript developer. Goes over components of Javascript Frameworks, DNS basics, Definition of an Event Loop, Testing, Optimization, Hash Functions, and much more. If none of those topics are remotely familiar to you, watch the videos now!
