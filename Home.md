@@ -2,7 +2,8 @@ Welcome to the Resources Wiki for Post-DBC Graduates. The Wiki is divided into s
 
 # Resource Sections
 
-* [Hiring](./Job-Searching)
+* [[Job Searching]]
+* [Hiring]
 * [[Speaking]]
 * [[Organising Meetups]]
 * [[Dev Interviews]]
