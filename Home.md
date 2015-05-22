@@ -3,13 +3,13 @@ Welcome to the Resources Wiki for Post-DBC Graduates. The Wiki is divided into s
 # Resource Sections
 
 * [[Job Searching]]
-* [Hiring]
+* [[Hiring]]
 * [[Speaking]]
 * [[Organising Meetups]]
 * [[Dev Interviews]]
 * [[Networking]]
 * [[Mentorships]]
-* [Learning Another Language](./Learning-Another-Language)
+* [[Learning Another Language]]
 
 ## Contribution Guide
 
