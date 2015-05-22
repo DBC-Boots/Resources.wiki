@@ -11,7 +11,7 @@ Welcome fellow Node Callbacks. Javascript has come a long way since its introduc
 
 ## AngularJS
 
-* The motherload of all resources about AngularJS. [AngularJS Learning](https://github.com/jmcunningham/AngularJS-Learning)
+* [AngularJS Learning](https://github.com/jmcunningham/AngularJS-Learning). The motherload of all resources about AngularJS. 
 
 ## EmberJS
 
