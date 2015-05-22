@@ -2,7 +2,7 @@
 
 # Python Resources 
 
-This is a collection of useful resources that I put together to learn Python as a developer.
+This is a collection of useful resources that [Stefano](https://github.com/stefanosc) put together to learn Python as a developer.
 
 *   David Goodger's [Code Like a Pythonista](http://python.net/~goodger/projects/pycon/2007/idiomatic/presentation.html)
 *   [PEP 8 - Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
