@@ -8,4 +8,4 @@ You couldn't find that Rails job. Aw shucks. But you're in luck. You received a 
 * [PHP](Learning-Languages-PHP)
 * [Javascript](Learning-Languages-Javascript)
 * [CSS](Learning-Languages-CSS)
-* [Advanced Ruby](Learning-Languages-Advanced-Ruby)
+* [Ruby For Advanced Beginners](Learning-Languages-Advanced-Ruby)
