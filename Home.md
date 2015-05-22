@@ -18,6 +18,12 @@ Looking at very well documented Github Wikis, for example [Snowplow](https://git
 ### Name Spacing
 
 - **Job Searching** -> [*pending*]
+- **Hiring** -> [*pending*]
+- **Speaking** -> [*pending*]
+- **Organizing Meetups** -> [*pending*]
+- **Dev Interviews** -> [*pending*]
+- **Networking** -> [*pending*]
+- **Mentorships** -> [*pending*]
 - **Learning Another Language** -> Language-Learning-[*name of page*]
 
 ### Edit Message
