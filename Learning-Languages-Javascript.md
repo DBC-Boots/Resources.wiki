@@ -19,4 +19,5 @@ Welcome fellow Node Callbacks. Javascript has come a long way since its introduc
 
 # Javascript Videos
 
-* [Talks For Every Javascript Developer curated by Angelina Fabbro](https://www.youtube.com/playlist?list=PLseEp7p6Ewia6RT5Ngz8yk-t-jAZvA-8N). A great collection of Javascript videos for anyone starting out as a Javascript developer. Goes over components of Javascript Frameworks, DNS basics, Definition of an Event Loop, Testing, Optimization, Hash Functions, and much more. If none of those topics are remotely familiar to you, watch the videos now!
+* [Talks For Every Javascript Developer curated by Angelina Fabbro](https://www.youtube.com/playlist?list=PLseEp7p6Ewia6RT5Ngz8yk-t-jAZvA-8N). A great playlist of Javascript videos on Youtube for anyone starting out as a Javascript developer. Goes over components of Javascript Frameworks, DNS basics, Definition of an Event Loop, Testing, Optimization, Hash Functions, and much more. If none of those topics are remotely familiar to you, watch the videos now!
+* [Where Angelina Fabbro Teaches Us Things And Makes Us Laugh](https://www.youtube.com/playlist?list=PLseEp7p6EwiakjMZ_fXUs3F9xfcr979v5). Another Youtube video playlist from the woman who curated the previous list. She also gives excellent talks about HTML Canvas, the Shadow DOM, SEO, and much more.
