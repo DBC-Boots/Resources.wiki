@@ -1,3 +1,3 @@
 Languages
 
-* [PHP](./Language-Learning-PHP)
+* [PHP](Language-Learning-PHP)
