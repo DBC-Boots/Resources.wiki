@@ -3,4 +3,4 @@ Welcome to the Resources Wiki for Post-DBC Graduates. The Wiki is divided into s
 Sections:
 
 * Job Searching
-* [Learning Another Language](./)
+* [Learning Another Language](./Learning-Another-Language)
