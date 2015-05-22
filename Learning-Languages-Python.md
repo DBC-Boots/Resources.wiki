@@ -24,10 +24,10 @@ This is a collection of useful resources that [Stefano](https://github.com/stefa
 *   The Official [Python Tutorial](https://docs.python.org/3.4/tutorial/index.html)  
      This might be a bit too verbose..
 
-On Generators  
+### On Generators  
  [Generators in Python](http://www.dabeaz.com/generators/)
 
-Then a few suggestions:
+### More Suggestions
 
 *   [Hyperpolyglot](http://hyperpolyglot.org/scripting)  
      a cool side by side comparison between JavaScript, PHP, Python, Ruby
@@ -36,7 +36,7 @@ Then a few suggestions:
     *   [exorcism.io](www.exercism.io/)
     *   [project euler](https://projecteuler.net/)
 
-And finally some courses:
+### Courses
 
 *   https://wiki.python.org/moin/PythonTraining#USA
 *   [Python for Programmers](https://course.ucsc-extension.edu/modules/shop/index.html?action=section&OfferingID=1531625&SectionID=5276081)
