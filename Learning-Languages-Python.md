@@ -38,6 +38,6 @@ This is a collection of useful resources that [Stefano](https://github.com/stefa
 
 ### Courses
 
-*   https://wiki.python.org/moin/PythonTraining#USA
+*   [Python Training USA](https://wiki.python.org/moin/PythonTraining#USA)
 *   [Python for Programmers](https://course.ucsc-extension.edu/modules/shop/index.html?action=section&OfferingID=1531625&SectionID=5276081)
 *   [Berkeley Python Bootcamp 2013](http://www.pythonbootcamp.info/links)
