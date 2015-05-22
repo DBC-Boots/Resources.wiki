@@ -5,7 +5,7 @@ Welcome to the Resources Wiki for Post-DBC Graduates. The Wiki is divided into s
 * [[Job Searching]]
 * [[Hiring]]
 * [[Speaking]]
-* [[Organising Meetups]]
+* [[Organizing Meetups]]
 * [[Dev Interviews]]
 * [[Networking]]
 * [[Mentorships]]
