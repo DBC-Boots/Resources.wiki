@@ -11,6 +11,5 @@ Looking at very well documented Github Wikis, for example [Snowplow](https://git
 
 ### Name Spacing
 
-**Job Searching** -> [*pending*]
-
-**Learning Another Language** -> Language-Learning-[*name of page*]
+- **Job Searching** -> [*pending*]
+- **Learning Another Language** -> Language-Learning-[*name of page*]
