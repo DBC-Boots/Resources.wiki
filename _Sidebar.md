@@ -1,3 +1,5 @@
 Languages
 
-* [PHP](Language-Learning-PHP)
+* [Python](Learning-Languages-Python)
+* [PHP](Learning-Languages-PHP)
+* [Javascript](Learning-Languages-Javascript)
