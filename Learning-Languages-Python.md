@@ -27,7 +27,7 @@ This is a collection of useful resources that [Stefano](https://github.com/stefa
 On Generators  
  [Generators in Python](http://www.dabeaz.com/generators/)
 
-Then a few suggestions I received:
+Then a few suggestions:
 
 *   [Hyperpolyglot](http://hyperpolyglot.org/scripting)  
      a cool side by side comparison between JavaScript, PHP, Python, Ruby
