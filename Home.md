@@ -13,3 +13,7 @@ Looking at very well documented Github Wikis, for example [Snowplow](https://git
 
 - **Job Searching** -> [*pending*]
 - **Learning Another Language** -> Language-Learning-[*name of page*]
+
+### Edit Message
+
+Personally haven't been too good about it. Make it short and to the point if you're editing someone else's sentences.
