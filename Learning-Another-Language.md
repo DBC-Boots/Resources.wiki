@@ -4,4 +4,6 @@ You couldn't find that Rails job. Aw shucks. But you're in luck. You received a 
 
 # Languages
 
-* [[PHP]]
+* [Python](Language-Learning-Python)
+* [PHP](Language-Learning-PHP)
+* [Javascript](Language-Learning-Javascript)
