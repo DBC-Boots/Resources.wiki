@@ -6,7 +6,9 @@ If you really want to start speaking, **start today**. It doesn't matter where o
 
 That said, you're probably not prepared enough yet, so the second thing is **practice**. Practice your speech at least once in front of a mirror, and once in front of someone else. Most first-time speakers have a difficult time speaking to an audience, so this exercise helps alleviate some of that stress.
 
-**Don't write out your whole speech**.
+**Don't write out your whole speech**. I think the most boring talk is one where someone writes out their speech on a Powerpoint and lazily reads off the slides word by word. A professor of mine did that, and I slept through most of the class. It doesn't engage the audience and if you're reading from the slide, it most likely means you're not facing the audience, unless you have a teleprompter.
+
+**Stand Firm and Don't Fidget**. I have difficulty with this one because I like to move my hands a lot. If you're fidgeting, turn those actions into dramatic hand gestures. At least then you'll seem like you just came out of a theater performance.
 
 # Resources
 
