@@ -4,6 +4,10 @@ Welcome fellow Node Callbacks. Javascript has come a long way since its introduc
 
 # Javascript Resources
 
+## Front-end Development
+
+* [A Baseline for Front-End Engineers](http://rmurphey.com/blog/2012/04/12/a-baseline-for-front-end-developers/), by [Rebecca Murphey](https://twitter.com/rmurphey) | [Github](https://github.com/rmurphey). Updated [2015 Version](http://rmurphey.com/blog/2015/03/23/a-baseline-for-front-end-developers-2015/). An absolute must-read for anyone looking for a job as a front-end engineer. In-depth post about the tools you should be using (or looking into).
+
 ## Node.js
 
 * [NodeJS Learning](https://github.com/sergtitov/NodeJS-Learning)
