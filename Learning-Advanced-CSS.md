@@ -4,14 +4,14 @@
 
 ## CSS preprocessors
 
-* [Sass](http://sass-lang.com/)
-* [Less.js](http://lesscss.org/)
+### [Sass](http://sass-lang.com/)
+
+### [Less.js](http://lesscss.org/)
 
 ## Frameworks
 
-* Twitter's [Bootstrap]()
-* Zurb's [Foundation]()
-
+* Twitter's [Bootstrap](http://getbootstrap.com/)
+* Zurb's [Foundation](http://foundation.zurb.com/)
 
 ## Talks
 
