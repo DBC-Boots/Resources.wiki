@@ -5,6 +5,7 @@ Want to continue learning about tech outside of DBC or work? Podcasts have becom
 ## Developers
 
 * [Code Newbie Podcast](http://www.codenewbie.org/podcast) - An interview series with developers.
+* [SVG Immersion Podcast](http://svgimmersion.com/) - Rob Levin of [Mavenlink](https://www.mavenlink.com/) hosts this show with a guest to talk sometimes about SVG, but almost always about front-end development and UI/UX.
 
 ## Technology News
 
