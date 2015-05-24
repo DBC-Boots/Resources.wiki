@@ -5,7 +5,7 @@ You couldn't find that Rails job. Aw shucks. But you're in luck. You received a 
 # Languages
 
 * [Python](Learning-Python)
-* [PHP](Learning-Languages-PHP)
-* [Javascript](Learning-Languages-Javascript)
-* [CSS for Advanced Beginners](Learning-Languages-Advanced-CSS)
-* [Ruby For Advanced Beginners](Learning-Languages-Advanced-Ruby)
+* [PHP](Learning-PHP)
+* [Javascript](Learning-Javascript)
+* [CSS for Advanced Beginners](Learning-Advanced-CSS)
+* [Ruby For Advanced Beginners](Learning-Advanced-Ruby)
