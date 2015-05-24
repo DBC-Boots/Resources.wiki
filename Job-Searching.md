@@ -8,3 +8,5 @@ A resources guide to job searching. You will also find success stories here too.
 * [[Success Stories]]
 * [[Job Positions]]
 * [[Negotiations]]
+* [[Cold Outreach]]
+* [[Leveraging Social Networks]]
