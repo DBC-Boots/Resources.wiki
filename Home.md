@@ -45,4 +45,4 @@ Thanks to [Oli Treadwell](https://twitter.com/olitreadwell) for the idea on May 
 
 > Like a style guide
 
-Hence this Github organization was born. [Jeremy Wong](https://twitter.com/jermspeaks) has been running most of this organization.
+Hence this Github organization was born. [Jeremy Wong](https://twitter.com/jermspeaks) has been running most of this organization. [Kelly Yamamoto]() suggests us to follow the organization's [Code of Conduct]().
