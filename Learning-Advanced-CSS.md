@@ -14,6 +14,8 @@
 
 ### [Myth](http://www.myth.io/)
 
+> A standards inspired CSS pre-processor.
+
 ### [Rework](https://github.com/reworkcss/rework)
 
 > CSS manipulations built on [`css`](https://github.com/reworkcss/css), allowing
