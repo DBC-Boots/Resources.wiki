@@ -2,6 +2,17 @@
 
 # CSS for Advanced Beginners
 
+## CSS preprocessors
+
+* [Sass](http://sass-lang.com/)
+* [Less.js](http://lesscss.org/)
+
+## Frameworks
+
+* Twitter's [Bootstrap]()
+* Zurb's [Foundation]()
+
+
 ## Talks
 
 * [Jen Simmons: Getting Out of Our Ruts](https://www.youtube.com/watch?v=kRYrbcGWjzU). [Same talk, but more recent](https://www.youtube.com/watch?v=ZNpn7FBp_9U).
