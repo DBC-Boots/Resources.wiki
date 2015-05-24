@@ -19,6 +19,7 @@ Welcome fellow Node Callbacks. Javascript has come a long way since its introduc
 ## AngularJS
 
 * [AngularJS Learning](https://github.com/jmcunningham/AngularJS-Learning). The motherload of all resources about AngularJS. 
+* [Promises in AngularJS, Explained as a Cartoon](http://andyshora.com/promises-angularjs-explained-as-cartoon.html). [Andy Shora](https://twitter.com/andyshora) uses cartoons to demostrate how promises work in AngularJS (as well as how the $q library handles it in other JS apps).
 
 ## EmberJS
 
