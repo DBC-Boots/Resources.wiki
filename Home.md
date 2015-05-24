@@ -32,3 +32,17 @@ Looking at very well documented Github Wikis, for example [Snowplow](https://git
 ### Edit Message
 
 Personally haven't been too good about it. Make it short and to the point if you're editing someone else's sentences.
+
+## Credits
+
+Thanks to [Oli Treadwell](https://twitter.com/olitreadwell) for the idea on May 6th, 8:14 AM.
+
+> @channel: spitballin’ ideas here, but have we thought about creating a github repo from DBC alums for DBC alums, which talks about different categories relevant to devs post-graduation? Or has this already been done?
+
+> Topics of interest: Hiring, Speaking, Organising Meetups, Dev Interviews, Networking, Mentee & Mentors.
+
+> I imagine it’d start out really loosely and then as it grows it can move around and be re-structured. It seems like there’s a lot of space here for a publicly created "DBC alum accredited” resource like this to bring more people into the DBC fold and also help everyone.
+
+> Like a style guide
+
+Hence this Github organization was born. [Jeremy Wong](https://twitter.com/jermspeaks) has been running most of this organization.
