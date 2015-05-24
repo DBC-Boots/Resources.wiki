@@ -4,7 +4,7 @@ Want to continue learning about tech outside of DBC or work? Podcasts have becom
 
 ## Developers
 
-* [Code Newbie Podcast](http://www.codenewbie.org/podcast)
+* [Code Newbie Podcast](http://www.codenewbie.org/podcast) - An interview series with developers.
 
 ## Technology News
 
