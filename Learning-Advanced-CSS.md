@@ -6,6 +6,11 @@
 
 ### [Sass](http://sass-lang.com/)
 
+#### Sass Libraries
+
+* Compass
+* Bourbon
+
 ### [Less.js](http://lesscss.org/)
 
 ### [Stylus](http://learnboost.github.io/stylus/)
@@ -13,8 +18,6 @@
 ### [CSS-Crush](http://the-echoplex.net/csscrush/)
 
 ### [Myth](http://www.myth.io/)
-
-> A standards inspired CSS pre-processor.
 
 ### [Rework](https://github.com/reworkcss/rework)
 
