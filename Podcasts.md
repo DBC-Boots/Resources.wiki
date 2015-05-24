@@ -26,3 +26,7 @@ Used to be a huge TWiT fan, so I've included some of their best-of shows.
 * [Tech News Today](http://twit.tv/show/tech-news-today) - A daily round-up show of tech news.
 * [Security Now](http://twit.tv/show/security-now) - A security specific tech show of security news.
 * [Triangulation](http://twit.tv/show/triangulation) - An interview show with luminary minds in tech.
+
+### [The Verge](http://www.theverge.com)
+
+* [The Vergecast](http://www.theverge.com/label/the-vergecast)
