@@ -11,7 +11,7 @@ Want to continue learning about tech outside of DBC or work? Podcasts have becom
 
 Used to be a huge TWiT fan, so I've included some of their best-of shows.
 
-* TWiT Shows
+* [TWiT.tv Network](http://twit.tv/)
   * [This Week in Tech](http://twit.tv/show/this-week-in-tech/) - A weekly roundtable commentary of the week's tech news.
   * [Tech News Today](http://twit.tv/show/tech-news-today) - A daily round-up show of tech news.
   * [Security Now](http://twit.tv/show/security-now) - A security specific tech show of security news.
