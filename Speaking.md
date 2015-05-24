@@ -1,5 +1,13 @@
 > [Wiki](Home) ▸ **Speaking**
 
+# Tips and Tricks
+
+If you really want to start speaking, **start today**. It doesn't matter where or with who, just start talking. There's really not going to be anytime better than now. It could be in front of your family, at a bar, while doing a handstand. Okay, probably not that last one, but you get what I mean.
+
+That said, you're probably not prepared enough yet, so the second thing is **practice**. Practice your speech at least once in front of a mirror, and once in front of someone else. Most first-time speakers have a difficult time speaking to an audience, so this exercise helps alleviate some of that stress.
+
+**Don't write out your whole speech**.
+
 # Resources
 
 * [Technically Speaking](http://tinyletter.com/techspeak) ([Twitter](https://twitter.com/techspeakdigest)) is a weekly email subscription (via Tinyletter) by [Chiu-Ki Chan](https://twitter.com/chiuki) and [Cate Huston](https://twitter.com/catehstn). The weekly newsletter highlights upcoming conference call for proposal deadlines as well as a link round-up of the week's speaking articles written by actual speakers.
