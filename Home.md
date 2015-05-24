@@ -10,6 +10,7 @@ Welcome to the Resources Wiki for Post-DBC Graduates. The Wiki is divided into s
 * [[Networking]]
 * [[Mentorships]]
 * [[Learning Another Language]]
+* [[Podcasts]]
 
 ## Contribution Guide
 
