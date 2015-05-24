@@ -22,7 +22,7 @@ TODO: Talk about Mastery
 
 ## DevOps
 
-* Book: The Phoenix Project()
+* Book: [The Phoenix Project: A Novel about IT, DevOps, and Helping Your Business Win](http://www.amazon.com/Phoenix-Project-DevOps-Helping-Business/dp/0988262509)
 
 ## Web Designer
 
