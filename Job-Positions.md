@@ -16,6 +16,8 @@ The infamous "full-stack engineer". Google `Full Stack Engineer Dead`, and you c
 
 Andy Shore writes "[The Myth of the Full-stack Developer](http://andyshora.com/full-stack-developers.html)"
 
+TODO: Talk about Mastery
+
 ## DevOps
 
 ## Web Designer
