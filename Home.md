@@ -24,7 +24,7 @@ Looking at very well documented Github Wikis, for example [Snowplow](https://git
 - **Dev Interviews** -> [*pending*]
 - **Networking** -> [*pending*]
 - **Mentorships** -> [*pending*]
-- **Learning Another Language** -> Language-Learning-[*name of page*]
+- **Learning Another Language** -> Language-[*name of page*]
 
 ### Edit Message
 
