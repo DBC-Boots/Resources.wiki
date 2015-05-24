@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Code of Conduct**
+
 # Code of Conduct
 
 Unabashedly taken from [Django Code of Conduct](https://www.djangoproject.com/conduct/)
