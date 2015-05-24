@@ -8,5 +8,9 @@ Want to continue learning about tech outside of DBC or work? Podcasts have becom
 
 ## Technology News
 
+Used to be a huge TWiT fan, so I've included some of their best-of shows.
+
 * TWiT Shows
   * [This Week in Tech](http://twit.tv/show/this-week-in-tech/)
+  * [Security Now](http://twit.tv/show/security-now)
+  * [Triangulation](http://twit.tv/show/triangulation)
