@@ -24,6 +24,8 @@ TODO: Talk about Mastery
 
 ## Web Designer
 
+* [The Non-Designer's Design Book](http://www.amazon.com/gp/product/0321534042/) (Book)
+
 ## UX
 
 * [The Only UX Reading List](https://medium.com/@span870/the-only-ux-reading-list-ever-d420edb3f4ff) (Medium)
