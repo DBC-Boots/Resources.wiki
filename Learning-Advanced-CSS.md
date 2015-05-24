@@ -8,6 +8,18 @@
 
 ### [Less.js](http://lesscss.org/)
 
+### [Stylus](http://learnboost.github.io/stylus/)
+
+### [CSS-Crush](http://the-echoplex.net/csscrush/)
+
+### [Myth](http://www.myth.io/)
+
+### [Rework](https://github.com/reworkcss/rework)
+
+> CSS manipulations built on [`css`](https://github.com/reworkcss/css), allowing
+you to automate vendor prefixing, create your own properties, inline images,
+anything you can imagine!
+
 ## Frameworks
 
 * Twitter's [Bootstrap](http://getbootstrap.com/)
