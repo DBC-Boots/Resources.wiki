@@ -6,6 +6,11 @@ Want to continue learning about tech outside of DBC or work? Podcasts have becom
 
 ### [DevChat.tv](http://devchat.tv/)
 * [Ruby Rogues](http://devchat.tv/ruby-rogues/) - A weekly roundtable panel show talking about Ruby and other full-stack web development. [Charles Max Wood](https://twitter.com/cmaxw), the show and network's creator, usually hosts the show, although not always.
+* [Javascript Jabber](http://devchat.tv/js-jabber)
+* [iPhreaks](http://devchat.tv/iphreaks)
+* [Freelancers' Show](http://devchat.tv/freelancers)
+* [Adventures in Angular](http://devchat.tv/adventures-in-angular)
+* [RailsClips](http://devchat.tv/rails-clips)
 
 ### Other Shows
 * [Code Newbie Podcast](http://www.codenewbie.org/podcast) - Hosted by [Saron Yibarek](https://twitter.com/saronyitbarek) who runs [Code Newbie](http://www.codenewbie.org/) interviews different type of developers, from developers like [Zed Shaw](http://www.codenewbie.org/podcast/the-hard-way) of `Coding the Hard Way` book series to new developers. Also check out [Code Club](http://www.codenewbie.org/code-club), a place to host a small, virtual hangout to learn something new.
