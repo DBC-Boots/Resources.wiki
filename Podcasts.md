@@ -1,3 +1,3 @@
 # Podcasts
 
-* (Code Newbie Podcast)[http://www.codenewbie.org/podcast]
+* [Code Newbie Podcast](http://www.codenewbie.org/podcast)
