@@ -30,3 +30,7 @@ Used to be a huge TWiT fan, so I've included some of their best-of shows.
 ### [The Verge](http://www.theverge.com)
 
 * [The Vergecast](http://www.theverge.com/label/the-vergecast)
+
+### Other Shows
+
+* [Daily Tech News Show](http://www.dailytechnewsshow.com/)
