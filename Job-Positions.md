@@ -20,8 +20,10 @@ TODO: Talk about Mastery
 
 ## DevOps
 
+* Book: The Phoenix Project()
+
 ## Web Designer
 
 ## UX
 
-* [The Only UX Reading List](https://medium.com/@span870/the-only-ux-reading-list-ever-d420edb3f4ff)
+* [The Only UX Reading List](https://medium.com/@span870/the-only-ux-reading-list-ever-d420edb3f4ff) (Medium)
