@@ -10,6 +10,8 @@ That said, you're probably not prepared enough yet, so the second thing is **pra
 
 **Stand Firm and Don't Fidget**. I have difficulty with this one because I like to move my hands a lot. If you're fidgeting, turn those actions into dramatic hand gestures. At least then you'll seem like you just came out of a theater performance.
 
+**Know Your Audience**. Structure your talk for the people who are going to listen to you. If it's in front of a bunch of developers, tailor the talk to be about programming. If it's in front of VPs and Executives, dumb down the tech or use analogies. Don't dwell a lot on the details and minutiae of your code.
+
 # Resources
 
 * [Technically Speaking](http://tinyletter.com/techspeak) ([Twitter](https://twitter.com/techspeakdigest)) is a weekly email subscription (via Tinyletter) by [Chiu-Ki Chan](https://twitter.com/chiuki) and [Cate Huston](https://twitter.com/catehstn). The weekly newsletter highlights upcoming conference call for proposal deadlines as well as a link round-up of the week's speaking articles written by actual speakers.
