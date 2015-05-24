@@ -13,6 +13,7 @@ Join our Slack channel, [#Resources](https://reply-all.slack.com/messages/resour
 * [[Mentorships]]
 * [[Learning Another Language]]
 * [[Podcasts]]
+* [[Code of Conduct]]
 
 ## Contribution Guide
 
