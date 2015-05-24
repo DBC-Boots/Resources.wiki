@@ -1,5 +1,7 @@
 Welcome to the Resources Wiki for Post-DBC Graduates. The Wiki is divided into subsections.
 
+Join our Slack channel, [#Resources](https://reply-all.slack.com/messages/resources/), on [Reply-All](reply-all.slack.com/messages/general/).
+
 # Resource Sections
 
 * [[Job Searching]]
