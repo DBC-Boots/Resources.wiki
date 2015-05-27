@@ -4,5 +4,5 @@
 
 * [AngelList](https://angel.co/) - Platform to look at startups, their VC funding rounds, the founders, or other company information.
 * [Mattermark](https://mattermark.com/) - App to browse through quantified data for startups. If the app is not for, but you're interested in working for a start-up, they run an excellent daily newsletter called [Mattermark Daily](https://mattermark.com/category/mattermark-daily/) highlighting the startup news, opinions, and events.
-* [Hired]() - *Warning*: They aren't too good for junior engineers.
+* [Hired](https://hired.com/) - *Warning*: They aren't too good for junior engineers.
 * [Lunchcruit](http://lunchcruit.com/) - Scope out companies that offer a free lunch, request lunch, and then get lunch at this company while seeing if you're a good fit. Thanks to [Stephanie](https://github.com/Stephanie-Chou) for the link.
