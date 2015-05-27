@@ -43,3 +43,7 @@ TODO: Talk about Mastery
 
 * Steve Krug's books [Don't Make Me Think](http://www.amazon.com/Dont-Make-Think-Revisited-Usability/dp/0321965515) paired with [Rocket Surgery Made Easy](http://www.amazon.com/Rocket-Surgery-Made-Easy--Yourself/dp/0321657292/ref=sr_1_2?s=books&ie=UTF8&qid=1432457661&sr=1-2&keywords=krug). **Don't Make Me Think** is about designing websites from the point of view of the user. Written over ten years ago and still absolutely relevant. **Rocket Surgery Made Easy** is a book on how to implement usability tests, i.e. getting a user in front of your product.
 * [Unicorns](https://unicorns.io/) - Live stream your iPhone screen
+
+## Product Manager
+
+* [Product Hunt](http://www.producthunt.com/) - The ever so popular social media site for products. Also claimed as the IMDB for products.
