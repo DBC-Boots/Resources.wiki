@@ -6,8 +6,6 @@ Here is a list of job positions and a deep dive into each role.
 
 ## Front-end Developer
 
-Also known as: `UI Engineer`
-
 * [A Baseline for Front-End Engineers](http://rmurphey.com/blog/2012/04/12/a-baseline-for-front-end-developers/), by [Rebecca Murphey](https://twitter.com/rmurphey) | [Github](https://github.com/rmurphey). Updated [2015 Version](http://rmurphey.com/blog/2015/03/23/a-baseline-for-front-end-developers-2015/). An absolute must-read for anyone looking for a job as a front-end engineer. In-depth post about the tools you should be using (or looking into).
 * [The Two Pillars of Javascript, Part 1](https://medium.com/javascript-scene/the-two-pillars-of-javascript-ee6f3281e7f3) & [Part 2: Functional Programming](https://medium.com/javascript-scene/the-two-pillars-of-javascript-pt-2-functional-programming-a63aa53a41a4). Eric Elliott writes about what every Javascript developer should know: Prototypal Inheritance (objects without classes) and Lambdas, cornerstones of Functional Programming.
 
@@ -33,7 +31,7 @@ TODO: Talk about Mastery
 
 * [The Non-Designer's Design Book](http://www.amazon.com/gp/product/0321534042/) (Book)
 
-## UX
+## UI/UX
 
 * [The Only UX Reading List](https://medium.com/@span870/the-only-ux-reading-list-ever-d420edb3f4ff) (Medium)
 * Steve Krug's books [Don't Make Me Think](http://www.amazon.com/Dont-Make-Think-Revisited-Usability/dp/0321965515) paired with [Rocket Surgery Made Easy](http://www.amazon.com/Rocket-Surgery-Made-Easy--Yourself/dp/0321657292/ref=sr_1_2?s=books&ie=UTF8&qid=1432457661&sr=1-2&keywords=krug). **Don't Make Me Think** is about designing websites from the point of view of the user. Written over ten years ago and still absolutely relevant. **Rocket Surgery Made Easy** is a book on how to implement usability tests, i.e. getting a user in front of your product.
