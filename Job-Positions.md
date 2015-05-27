@@ -4,7 +4,7 @@
 
 Here is a list of job positions and a deep dive into each role.
 
-## Front-end Engineer
+## Front-end Developer
 
 Also known as: `UI Engineer`
 
@@ -13,7 +13,7 @@ Also known as: `UI Engineer`
 
 > **You never need classes in JavaScript**, and I have never seen a situation where class is a better approach than the alternatives. If you can think of any, leave a comment, but I’ve been making that challenge for years now, and *nobody has come up with a good use-case* — just flimsy arguments about micro-optimizations or style preferences.
 
-## Back-end Engineer
+## Back-end Developer
 
 Also known as: `Server-Side Engineer`
 
