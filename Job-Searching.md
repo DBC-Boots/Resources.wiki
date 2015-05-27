@@ -4,7 +4,7 @@ A resources guide to job searching. You will also find success stories here too.
 
 # Resources
 
-* [[Research]]
+* [[Job Research]]
 * [[Finding The Right Employer]]
 * [[Success Stories]]
 * [[Job Positions]] - Type of positions you may find
