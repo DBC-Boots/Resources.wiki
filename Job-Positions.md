@@ -30,6 +30,8 @@ TODO: Talk about Mastery
 ## Web Designer
 
 * [The Non-Designer's Design Book](http://www.amazon.com/gp/product/0321534042/) (Book)
+* [The Year of the Looking Glass](https://medium.com/the-year-of-the-looking-glass) - A blog post series on Medium by [Julie Zhuo](https://twitter.com/joulee), Product Design Director at Facebook. Her most popular post: [Junior Designers vs. Senior Designers](https://medium.com/the-year-of-the-looking-glass/junior-designers-vs-senior-designers-fbe483d3b51e)
+* [Weekly Re-design Challenge](https://medium.com/weekly-redesign-challenge) - [Evan Dinsmore's](https://twitter.com/evandinsmore) articles on taking some popular application and redesigning it, once a week. Not updated anymore, but still valuable.
 
 ## UI/UX
 
