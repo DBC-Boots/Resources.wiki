@@ -35,6 +35,7 @@ TODO: Talk about Mastery
 
 * [The Only UX Reading List](https://medium.com/@span870/the-only-ux-reading-list-ever-d420edb3f4ff) (Medium)
 * Steve Krug's books [Don't Make Me Think](http://www.amazon.com/Dont-Make-Think-Revisited-Usability/dp/0321965515) paired with [Rocket Surgery Made Easy](http://www.amazon.com/Rocket-Surgery-Made-Easy--Yourself/dp/0321657292/ref=sr_1_2?s=books&ie=UTF8&qid=1432457661&sr=1-2&keywords=krug). **Don't Make Me Think** is about designing websites from the point of view of the user. Written over ten years ago and still absolutely relevant. **Rocket Surgery Made Easy** is a book on how to implement usability tests, i.e. getting a user in front of your product.
+* [7 Rules for Creating Gorgeous UI - Part 1](https://medium.com/@erikdkennedy/7-rules-for-creating-gorgeous-ui-part-1-559d4e805cda)
 
 ### Usability Tests
 
