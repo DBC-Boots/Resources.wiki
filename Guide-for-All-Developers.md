@@ -27,6 +27,13 @@ In [The Pragmatic Programmer](http://www.amazon.com/The-Pragmatic-Programmer-Jou
 
 ### OO & OOD
 
+#### SOLID Principles
+
+[Wikipedia](http://en.wikipedia.org/wiki/SOLID_%28object-oriented_design%29)
+
+
+
+
 #### Object Interfaces
 
 From [Stack Overflow](http://stackoverflow.com/questions/2866987/what-is-the-definition-of-interface-in-object-oriented-programming):
