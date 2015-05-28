@@ -22,3 +22,5 @@ In [The Pragmatic Programmer](http://www.amazon.com/The-Pragmatic-Programmer-Jou
 [Cunningham & Cunningham, Inc.](http://c2.com/cgi/wiki?DesignByContract)
 
 * [One .NET developer's take on Design with Contracts](https://relentlessdevelopment.wordpress.com/tag/design-by-contract/)
+* [Towards a Style of Contract Programming in PHP](http://blog.stuartherbert.com/php/2010/07/13/towards-a-style-of-contract-programming/)
+* [DBC with PHP using assertions](http://www.terminally-incoherent.com/blog/2008/06/05/design-by-contract-in-php-with-assertions/)
