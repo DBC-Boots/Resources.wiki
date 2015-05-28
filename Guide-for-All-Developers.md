@@ -20,3 +20,5 @@ In [The Pragmatic Programmer](http://www.amazon.com/The-Pragmatic-Programmer-Jou
 
 > DBC is a software correctness methodology. It uses preconditions and postconditions to document (or programmatically assert) the change in state caused by a piece of a program. 
 [Cunningham & Cunningham, Inc.](http://c2.com/cgi/wiki?DesignByContract)
+
+* [One .NET developer's take on Design with Contracts](https://relentlessdevelopment.wordpress.com/tag/design-by-contract/)
