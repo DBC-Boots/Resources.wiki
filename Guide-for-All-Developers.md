@@ -16,7 +16,7 @@ One of the most important ideas when working on a project is the idea of `techni
 
 ### Design by Contract and Interfaces
 
-In [The Pragmatic Programmer](), Design by Contract, or DBC (har har, not Dev Bootcamp), discusses the importance of pre- and post-conditions.
+In [The Pragmatic Programmer](http://www.amazon.com/The-Pragmatic-Programmer-Journeyman-Master/dp/020161622X), Design by Contract, or DBC (not to be confused with Dev Bootcamp), discusses the importance of pre- and post-conditions. Many languages have `interfaces` that help create these contracts.
 
 > DBC is a software correctness methodology. It uses preconditions and postconditions to document (or programmatically assert) the change in state caused by a piece of a program. 
 [Cunningham & Cunningham, Inc.](http://c2.com/cgi/wiki?DesignByContract)
