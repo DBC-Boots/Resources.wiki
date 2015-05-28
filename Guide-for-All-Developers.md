@@ -6,7 +6,7 @@
 
 ## Reading
 
-## Workflow
+## Elaborated Concepts
 
 ### Technical Debt
 
