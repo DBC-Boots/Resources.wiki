@@ -8,7 +8,6 @@ A resources guide to job searching. You will also find success stories here too.
 * [Job Research](Jobs-Research)
 * [[Finding The Right Employer]]
 * [Finding The Right Employer](Jobs-Finding-The-Right-Employer)
-* [[Success Stories]]
 * [Success Stories](Jobs-Success-Stories)
 * [[Job Positions]] - Type of positions you may find
 * [Negotiations](Jobs-Negotiations)
