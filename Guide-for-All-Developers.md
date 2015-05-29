@@ -16,7 +16,7 @@ One of the most important ideas when working on a project is the idea of `techni
 
 ### Git Workflow
 
-[**Git Flow**](https://github.com/nvie/gitflow) - An extension of git that helps for working on single features on a large project that could go into production. [Git Flow Cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/)
+[**Git Flow**](https://github.com/nvie/gitflow) - An extension of git that helps for working on single features on a large project that could go into production. Credits to Vincent Driessen and his branching model linked below. [Git Flow Cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/)
 
 Here's Ken.
 
