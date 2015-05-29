@@ -5,9 +5,12 @@ A resources guide to job searching. You will also find success stories here too.
 # Resources
 
 * [[Job Research]]
+* [Job Research](Jobs-Research)
 * [[Finding The Right Employer]]
+* [Finding The Right Employer](Jobs-Finding-The-Right-Employer)
 * [[Success Stories]]
+* [Success Stories](Jobs-Success-Stories)
 * [[Job Positions]] - Type of positions you may find
 * [Negotiations](Jobs-Negotiations)
-* [[Cold Outreach]]
-* [[Leveraging Social Networks]]
+* [Cold Outreach](Jobs-Cold-Outreach)
+* [Leveraging Social Networks](Jobs-Leveraging-Social-Networks)
