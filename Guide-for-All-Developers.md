@@ -6,12 +6,6 @@
 
 > When I first started working, there were so many factors around writing code that I didn’t know, that it was hard for me to focus on coding itself. Learning the domain model, estimation, design collaboration, git flow, and a deployment process, all while trying to show your technical worth can be hard. It took me months to learn all these little skills, but if you can learn some of them before entering the workforce, you can really hit the ground running! Not only that, but you’ll be able to talk about them knowledgeably at an interview, improving your chances of getting hired.
 
-## Blogs
-
-* [Hacker News](https://news.ycombinator.com/news) - Not technically a blog, but social news for software developers. Has taken the place of so many predecessors like [Slashdot](http://slashdot.org/)
-
-## Reading
-
 ## Elaborated Concepts
 
 ### Technical Debt
@@ -37,9 +31,6 @@ In [The Pragmatic Programmer](http://www.amazon.com/The-Pragmatic-Programmer-Jou
 
 [Wikipedia](http://en.wikipedia.org/wiki/SOLID_%28object-oriented_design%29)
 
-
-
-
 #### Object Interfaces
 
 From [Stack Overflow](http://stackoverflow.com/questions/2866987/what-is-the-definition-of-interface-in-object-oriented-programming):
@@ -47,3 +38,13 @@ From [Stack Overflow](http://stackoverflow.com/questions/2866987/what-is-the-def
 > It is actually a concept of abstraction and encapsulation. For a given "box", it declares the "inputs" and "outputs" of that box. In the world of software, that usually means the operations that can be invoked on the box (along with arguments) and in some cases the return types of these operations.
 
 > What it does not do is that it does not define what the semantics of these operations are, although it is commonplace (and very good practice) to document them in proximity to the declaration (e.g., via comments), or to pick good naming conventions. Nevertheless, there are no guarantees that these intentions would be followed.
+
+## Additional Resources
+
+### Blogs
+
+* [Hacker News](https://news.ycombinator.com/news) - Not technically a blog, but social news for software developers. Has taken the place of so many predecessors like [Slashdot](http://slashdot.org/)
+
+### Reading
+
+* [The Pragmatic Programmer](http://www.amazon.com/The-Pragmatic-Programmer-Journeyman-Master/dp/020161622X) - If you didn't read this before or during your DBC experience, you should read this book. It goes through a slew of things you did at DBC like refactoring, testing, DRY, and debugging, but it also has things on estimation, design by contract, and power editing. Basically, it's not a book you read once. You return back to it after working and start to write programs differently after you've worked on a few projects.
