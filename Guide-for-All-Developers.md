@@ -6,13 +6,21 @@
 
 > When I first started working, there were so many factors around writing code that I didn’t know, that it was hard for me to focus on coding itself. Learning the domain model, estimation, design collaboration, git flow, and a deployment process, all while trying to show your technical worth can be hard. It took me months to learn all these little skills, but if you can learn some of them before entering the workforce, you can really hit the ground running! Not only that, but you’ll be able to talk about them knowledgeably at an interview, improving your chances of getting hired.
 
-## Elaborated Concepts
+## More Things to Learn
 
 ### Technical Debt
 
 One of the most important ideas when working on a project is the idea of `technical debt`. When you start coding on a project, you make decisions at certain points that will incur some revisiting at a later point in time. If you don't take the time after coding a certain feature, or before the code goes into production, and address these things, whether it be to optimize an algorithm that's slowing down a system, or writing a necessary test you skipped over, you pay the consequences, sometimes severely, later on.
 
 * [Paying Down Your Technical Debt](http://blog.codinghorror.com/paying-down-your-technical-debt/) - An excellent blog post explaining the what and why of Technical Debt.
+
+### Git Workflow
+
+[**Git Flow**](https://github.com/nvie/gitflow) - An extension of git that helps for working on single features on a large project that could go into production. [Git Flow Cheatsheet](http://danielkummer.github.io/git-flow-cheatsheet/)
+
+Here's Ken.
+
+> Start using [a more professional git branching model](http://nvie.com/posts/a-successful-git-branching-model/) to build features and fix bugs. If you can, work with others so you can learn how to navigate conflicts. Ask mentors for advice on how to best avoid conflicts and safely merge code. Learn how to squash and amend commits, cherry-pick, create remote branches, and bisect. 
 
 ### Design by Contract
 
