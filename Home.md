@@ -22,7 +22,7 @@ Looking at very well documented Github Wikis, for example [Snowplow](https://git
 
 ### Name Spacing
 
-- **Job Searching** -> [*pending*]
+- **Job Searching** -> Jobs-[*name of page*]
 - **Hiring** -> [*pending*]
 - **Speaking** -> [*pending*]
 - **Organizing Meetups** -> [*pending*]
