@@ -4,6 +4,9 @@ Welcome fellow Node Callbacks. Javascript has come a long way since its introduc
 
 # Javascript Resources
 
+## ES6 or ES2015
+* [An Introduction to ES6 with io.js](https://github.com/tonypujals/demo-iojs-es6/blob/master/presentation.md)
+
 ## Node.js
 
 * [NodeJS Learning](https://github.com/sergtitov/NodeJS-Learning)
