@@ -19,3 +19,7 @@ That said, you're probably not prepared enough yet, so the second thing is **pra
 * [You Don’t Need to be Social to Speak](http://femgineer.com/2015/03/you-dont-need-to-be-social-to-speak/). The Femgineer, [Poornima Vijayashanker](https://twitter.com/poornima), was the founding engineer for Mint.com. After Mint was acquired by Intuit, she founded another successful company, and now teaches entrepreneurship by writing about how to build software products from ideas. She is also an avid speaker and has many posts, like this one, to help new speakers get their feet wet with speaking.
 * [Help Me Abstract](http://helpmeabstract.com/) - Submit your abstract via Github Gists and get it reviewed by a veteran speaker before submitting it to conference/meet-up organizers.
 * [Hemingway App](http://www.hemingwayapp.com/). This app analyzes your writing to give you feedback on making your sentences bolder and clearer. Credits to [Oli](https://twitter.com/olitreadwell).
+
+## PowerPoint Alternatives
+* [Deck.js](https://github.com/imakewebthings/deck.js) - One shortcoming of PowerPoint is that it's hard to share it in the browser. You have to download the presentation and open it before you can look at the slides. And that's assuming you have PowerPoint installed. Deck.js makes beautiful presentations in the browser that you can immediately share after you give the presentation.
+* [Google Slides](https://www.google.com/slides/) - Part of the Google Drive set of tools for making presentations. 
