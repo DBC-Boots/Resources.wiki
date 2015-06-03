@@ -126,4 +126,6 @@ I don't know where to put there (ever-growing) list of books I have about techno
 
 ### Videos
 
-* [tba]
+#### Technologists
+
+* [![VC Chamath Palihapitiya talks of the lack of innovation in Silicon Valley](http://img.youtube.com/vi/_NK1HC9nvwg/0.jpg)](http://www.youtube.com/watch?v=_NK1HC9nvwg)
