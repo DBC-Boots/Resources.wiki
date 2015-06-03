@@ -11,6 +11,7 @@ Welcome fellow Node Callbacks. Javascript has come a long way since its introduc
 
 * [NodeJS Learning](https://github.com/sergtitov/NodeJS-Learning)
 * [Joyent NodeJS Resources](https://github.com/joyent/node/wiki/Resources)
+* [Node School](http://nodeschool.io/)
 
 ## AngularJS
 
