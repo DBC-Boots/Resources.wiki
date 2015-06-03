@@ -126,7 +126,9 @@ I don't know where to put there (ever-growing) list of books I have about techno
 
 ### Videos
 
-#### Technologists
+#### Silicon Valley
 
 * VC Chamath Palihapitiya talks of the lack of innovation in Silicon Valley
 [![VC Chamath Palihapitiya talks of the lack of innovation in Silicon Valley](http://img.youtube.com/vi/_NK1HC9nvwg/0.jpg)](http://www.youtube.com/watch?v=_NK1HC9nvwg)
+* Pirates of Silicon Valley - Part Documentary, part acted drama. Much more accurate than that recent Jobs movie. ($2.99 on Youtube)
+[![Pirates of Silicon Valley](http://img.youtube.com/vi/BI-nzUIYIX4/0.jpg)](https://www.youtube.com/watch?v=BI-nzUIYIX4)
