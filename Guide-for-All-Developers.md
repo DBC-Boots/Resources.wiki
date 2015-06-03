@@ -80,6 +80,7 @@ Want to continue learning about tech outside of DBC or work? Podcasts have becom
 ##### Other Shows
 * [Code Newbie Podcast](http://www.codenewbie.org/podcast) - Hosted by [Saron Yibarek](https://twitter.com/saronyitbarek) who runs [Code Newbie](http://www.codenewbie.org/) interviews different type of developers, from developers like [Zed Shaw](http://www.codenewbie.org/podcast/the-hard-way) of `Coding the Hard Way` book series to new developers. Also check out [Code Club](http://www.codenewbie.org/code-club), a place to host a small, virtual hangout to learn something new.
 * [SVG Immersion Podcast](http://svgimmersion.com/) - [Rob Levin](https://twitter.com/roblevintennis) of [Mavenlink](https://www.mavenlink.com/) hosts this show with a guest to talk sometimes about SVG, but almost always about front-end development and UI/UX.
+* [Build Podcast](http://build-podcast.com/)
 
 #### Technology News
 
