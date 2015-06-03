@@ -48,6 +48,7 @@ TODO: Talk about Mastery
 ## Data Science
 
 * [The Signal and the Noise: Why So Many Predictions Fail--but Some Don't](http://www.amazon.com/Signal-Noise-Many-Predictions-Fail--but/dp/0143125087)
+
 ## Product Manager
 
 * [Product Hunt](http://www.producthunt.com/) - The ever so popular social media site for products. Also claimed as the IMDB for products.
