@@ -53,6 +53,10 @@ From [Stack Overflow](http://stackoverflow.com/questions/2866987/what-is-the-def
 
 * [Hacker News](https://news.ycombinator.com/news) - Not technically a blog, but social news for software developers. Has taken the place of so many predecessors like [Slashdot](http://slashdot.org/)
 
+### Websites
+
+* [Insights Data Engineering](http://insightdataengineering.com/blog/pipeline_map.html) - Webpage describing more technology tools, like file systems and nosql databases.
+
 ### Podcasts
 
 Want to continue learning about tech outside of DBC or work? Podcasts have become a great medium for learning more about anything you want, including programming. Feel free to continue contributing to this list.
