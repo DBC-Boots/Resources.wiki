@@ -11,6 +11,12 @@ Here is a list of job positions and a deep dive into each role.
 
 > **You never need classes in JavaScript**, and I have never seen a situation where class is a better approach than the alternatives. If you can think of any, leave a comment, but I’ve been making that challenge for years now, and *nobody has come up with a good use-case* — just flimsy arguments about micro-optimizations or style preferences.
 
+### Cross-Browser Testing
+
+* [Cross Browser Testing](http://crossbrowsertesting.com/) - Free with [Codepen](http://codepen.io/) subscription. Tests over 400 browsers
+* [Saucelabs](https://saucelabs.com/)
+* [BrowserStack](https://www.browserstack.com/)
+
 ## Back-end Developer
 
 Also known as: `Server-Side Engineer`
