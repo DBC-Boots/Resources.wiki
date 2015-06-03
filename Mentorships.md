@@ -13,5 +13,5 @@ For SF based alumni who program in Python, [Hackbright](http://hackbrightacademy
 
 ### Books
 
-* [Apprenticeships Patterns](http://chimera.labs.oreilly.com/books/1234000001813/index.html) - See above under "Being a Mentee"
+* [Apprenticeships Patterns](http://chimera.labs.oreilly.com/books/1234000001813/index.html) - See above under [Being a Mentee](#Being a mentee)
 * [Mastery](http://www.amazon.com/Mastery-Robert-Greene/dp/014312417X) - Robert Greene writes about the power of apprenticeships and its use in history in context of today. You can read an excerpt of it [here](http://fourhourworkweek.com/2012/11/12/the-magic-of-apprenticeship-a-how-to-guide/).
