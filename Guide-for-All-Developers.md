@@ -105,6 +105,8 @@ I don't know where to put there (ever-growing) list of books I have about techno
 * [Hatching Twitter: A True Story of Money, Power, Friendship, and Betrayal](http://www.amazon.com/Hatching-Twitter-Story-Friendship-Betrayal/dp/1591847087)
 * [Steve Jobs](http://www.amazon.com/Steve-Jobs-Walter-Isaacson/dp/1451648545)
 * [The Innovators: How a Group of Hackers, Geniuses, and Geeks Created the Digital Revolution](http://www.amazon.com/Innovators-Hackers-Geniuses-Created-Revolution/dp/147670869X)
+* [Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future](http://www.amazon.com/Elon-Musk-SpaceX-Fantastic-Future/dp/0062301233)
+* [The Everything Store: Jeff Bezos and the Age of Amazon](http://www.amazon.com/Everything-Store-Jeff-Bezos-Amazon/dp/0316219282)
 
 ##### Entrepreneurship
 
