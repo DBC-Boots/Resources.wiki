@@ -94,3 +94,12 @@ Used to be a huge TWiT fan, so I've included some of their best-of shows.
 ### Reading
 
 * [The Pragmatic Programmer](http://www.amazon.com/The-Pragmatic-Programmer-Journeyman-Master/dp/020161622X) - If you didn't read this before or during your DBC experience, you should read this book. It goes through a slew of things you did at DBC like refactoring, testing, DRY, and debugging, but it also has things on estimation, design by contract, and power editing. Basically, it's not a book you read once. You return back to it after working and start to write programs differently after you've worked on a few projects.
+* [Coders At Work](http://www.amazon.com/Coders-Work-Reflections-Craft-Programming/dp/1430219483) - Interviews with successful programmers. From the same series as *[Founders At Work](#founders-at-work)*
+
+#### Technology World
+
+I don't know where to put there (ever-growing) list of books I have about technology. They really might not be pertinent to the world of being a developer, but none-the-less, I read too many books to count anyways.
+
+##### Entrepreneurship
+
+* <a id="founders-at-work"></a>[Founders At Work](http://www.amazon.com/Founders-Work-Stories-Startups-Early/dp/1430210788) - Jessica Levingston interviews 
