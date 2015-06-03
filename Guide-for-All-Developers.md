@@ -100,6 +100,8 @@ Used to be a huge TWiT fan, so I've included some of their best-of shows.
 
 I don't know where to put there (ever-growing) list of books I have about technology. They really might not be pertinent to the world of being a developer, but none-the-less, I read too many books to count anyways.
 
+* [The Innovator's Dilemma: The Revolutionary Book That Will Change the Way You Do Business](http://www.amazon.com/The-Innovators-Dilemma-Revolutionary-Business/dp/0062060244)
+
 ##### Entrepreneurship
 
 * <a id="founders-at-work"></a>[Founders At Work](http://www.amazon.com/Founders-Work-Stories-Startups-Early/dp/1430210788) - Jessica Levingston interviews start-up entrepreneurs who grew their companies big. More about business in tech than in the technical details.
@@ -107,6 +109,7 @@ I don't know where to put there (ever-growing) list of books I have about techno
 ##### Start-ups
 
 * [The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses](http://www.amazon.com/The-Lean-Startup-Entrepreneurs-Continuous/dp/0307887898) - Eric Ries describes his failed startup and what he has learned from advising other startups and watch them grow. He's working on a new book now, funded by backers on Kickstarter, so you should [check it out](https://www.kickstarter.com/projects/881308232/only-on-kickstarter-the-leaders-guide-by-eric-ries).
+* [Zero to One: Notes on Startups, or How to Build the Future](http://www.amazon.com/Zero-One-Notes-Startups-Future/dp/0804139296) - Based on Peter Thiel's Stanford course and notes, the book goes through some trends Thiel has seen in the start-ups he invests in.
 
 #### Communities
 
