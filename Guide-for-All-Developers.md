@@ -102,4 +102,4 @@ I don't know where to put there (ever-growing) list of books I have about techno
 
 ##### Entrepreneurship
 
-* <a id="founders-at-work"></a>[Founders At Work](http://www.amazon.com/Founders-Work-Stories-Startups-Early/dp/1430210788) - Jessica Levingston interviews 
+* <a id="founders-at-work"></a>[Founders At Work](http://www.amazon.com/Founders-Work-Stories-Startups-Early/dp/1430210788) - Jessica Levingston interviews start-up entrepreneurs who grew their companies big. More about business in tech than in the technical details.
