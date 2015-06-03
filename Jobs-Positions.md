@@ -39,6 +39,7 @@ TODO: Talk about Mastery
 * [The Year of the Looking Glass](https://medium.com/the-year-of-the-looking-glass) - A blog post series on Medium by [Julie Zhuo](https://twitter.com/joulee), Product Design Director at Facebook. Her most popular post: [Junior Designers vs. Senior Designers](https://medium.com/the-year-of-the-looking-glass/junior-designers-vs-senior-designers-fbe483d3b51e)
 * [Weekly Re-design Challenge](https://medium.com/weekly-redesign-challenge) - [Evan Dinsmore's](https://twitter.com/evandinsmore) articles on taking some popular application and redesigning it, once a week. Not updated anymore, but still valuable.
 * [Hack Design](https://hackdesign.org/) - Follow a 52 week course via email of the fundamentals of design, curated by top designers around the world.
+* [Level Up! - Web Design & Development Newsletter](http://tinyletter.com/levelupnewsletter) by [Ricardo Zea](https://twitter.com/ricardozea)
 
 ## UI/UX
 
