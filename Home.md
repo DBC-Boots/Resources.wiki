@@ -12,7 +12,6 @@ Join our Slack channel, [#Resources](https://reply-all.slack.com/messages/resour
 * [[Networking]]
 * [[Mentorships]]
 * [[Learning Another Language]]
-* [[Podcasts]]
 * [[Guide for All Developers]]
 * [[Code of Conduct]]
 
