@@ -6,7 +6,11 @@ For all other purposes, this is your section.
 
 ## Recruiters
 
+`WIP` - This will be a section about how to talk (and not talk) to recruiters.
+
 ## Meetups
+
+`WIP` - Some tips about going to meetups
 
 ## Managing Connections
 
