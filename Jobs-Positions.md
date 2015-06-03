@@ -48,6 +48,7 @@ TODO: Talk about Mastery
 ## Data Science
 
 * [The Signal and the Noise: Why So Many Predictions Fail--but Some Don't](http://www.amazon.com/Signal-Noise-Many-Predictions-Fail--but/dp/0143125087)
+* [Naked Statistics: Stripping the Dread from the Data](http://www.amazon.com/Naked-Statistics-Stripping-Dread-Data/dp/039334777X)
 
 ## Product Manager
 
