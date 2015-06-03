@@ -128,4 +128,5 @@ I don't know where to put there (ever-growing) list of books I have about techno
 
 #### Technologists
 
-* [![VC Chamath Palihapitiya talks of the lack of innovation in Silicon Valley](http://img.youtube.com/vi/_NK1HC9nvwg/0.jpg)](http://www.youtube.com/watch?v=_NK1HC9nvwg)
+* VC Chamath Palihapitiya talks of the lack of innovation in Silicon Valley
+[![VC Chamath Palihapitiya talks of the lack of innovation in Silicon Valley](http://img.youtube.com/vi/_NK1HC9nvwg/0.jpg)](http://www.youtube.com/watch?v=_NK1HC9nvwg)
