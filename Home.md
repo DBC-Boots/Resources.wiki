@@ -19,9 +19,9 @@ You can join our Slack channel, [#Resources](https://reply-all.slack.com/message
 
 Perhaps the excitement of graduation has finally waned and it's time to actually look for a job. Perhaps it's the angst of not having a job because your financial runway is about to crap out. Perhaps it's a lack of direction because you want to do and learn everything. This guide is written in a way to help you navigate through your excitement or fears of the next steps. 
 
-Many responses online may seem a negative about their experiences post-Dev Bootcamp, being left unprepared or feeling as though the job market isn't hiring. News flash, you're hirable, you just need to put yourself out there and really market yourself, which can be really challenging. What you should know by know is, you can always continue to learn to improve your skills, learn new things, and enjoy it.
+Many responses online may seem a negative about their experiences post-Dev Bootcamp, being left unprepared or feeling as though the job market isn't hiring. News flash, you're hirable, you just need to put yourself out there and really market yourself, which can be really challenging. 
 
-Or maybe you've had that first, bad experience outside of Dev Bootcamp and you're re-considering your options. We don't claim to have all of the answers, but if you browse around here long enough, you might be able to answer your own questions. 
+Or maybe you've had that first, bad experience outside of Dev Bootcamp and you're re-considering your options. We don't claim to have all of the answers, but if you browse around here long enough, you might be able to answer your own questions. The big take-away is, after Dev Bootcamp (or anytime in life for that matter), you never stop learning. Remember. You can talk about doing something. You can do something. Or you can do both.
 
 ## Contribution Guide
 
