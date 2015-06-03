@@ -101,6 +101,7 @@ Used to be a huge TWiT fan, so I've included some of their best-of shows.
 I don't know where to put there (ever-growing) list of books I have about technology. They really might not be pertinent to the world of being a developer, but none-the-less, I read too many books to count anyways.
 
 * [The Innovator's Dilemma: The Revolutionary Book That Will Change the Way You Do Business](http://www.amazon.com/The-Innovators-Dilemma-Revolutionary-Business/dp/0062060244)
+* [In The Plex: How Google Thinks, Works, and Shapes Our Lives](http://www.amazon.com/Plex-Google-Thinks-Works-Shapes/dp/1416596585)
 
 ##### Entrepreneurship
 
