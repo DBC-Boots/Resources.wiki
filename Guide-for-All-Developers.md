@@ -102,6 +102,9 @@ I don't know where to put there (ever-growing) list of books I have about techno
 
 * [The Innovator's Dilemma: The Revolutionary Book That Will Change the Way You Do Business](http://www.amazon.com/The-Innovators-Dilemma-Revolutionary-Business/dp/0062060244)
 * [In The Plex: How Google Thinks, Works, and Shapes Our Lives](http://www.amazon.com/Plex-Google-Thinks-Works-Shapes/dp/1416596585)
+* [Hatching Twitter: A True Story of Money, Power, Friendship, and Betrayal](http://www.amazon.com/Hatching-Twitter-Story-Friendship-Betrayal/dp/1591847087)
+* [Steve Jobs](http://www.amazon.com/Steve-Jobs-Walter-Isaacson/dp/1451648545)
+* [The Innovators: How a Group of Hackers, Geniuses, and Geeks Created the Digital Revolution](http://www.amazon.com/Innovators-Hackers-Geniuses-Created-Revolution/dp/147670869X)
 
 ##### Entrepreneurship
 
