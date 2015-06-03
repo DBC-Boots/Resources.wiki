@@ -17,6 +17,12 @@ You can join our Slack channel, [#Resources](https://reply-all.slack.com/message
 
 ## Introduction
 
+Perhaps the excitement of graduation has finally waned and it's time to actually look for a job. Perhaps it's the angst of not having a job because your financial runway is about to crap out. Perhaps it's a lack of direction because you want to do and learn everything. This guide is written in a way to help you navigate through your excitement or fears of the next steps. 
+
+Many responses online may seem a negative about their experiences post-Dev Bootcamp, being left unprepared or feeling as though the job market isn't hiring. News flash, you're hirable, you just need to put yourself out there and really market yourself, which can be really challenging. What you should know by know is, you can always continue to learn to improve your skills, learn new things, and enjoy it.
+
+Or maybe you've had that first, bad experience outside of Dev Bootcamp and you're re-considering your options. We don't claim to have all of the answers, but if you browse around here long enough, you might be able to answer your own questions. 
+
 ## Contribution Guide
 
 Looking at very well documented Github Wikis, for example [Snowplow](https://github.com/snowplow/snowplow/wiki) and [d3.js](https://github.com/mbostock/d3/wiki) from [this Quora thread](http://www.quora.com/What-are-some-examples-of-very-well-made-GitHub-wiki-pages-for-open-source-projects), the pages are name-spaced corresponding to its section.
