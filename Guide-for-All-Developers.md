@@ -118,7 +118,12 @@ I don't know where to put there (ever-growing) list of books I have about techno
 
 * [The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses](http://www.amazon.com/The-Lean-Startup-Entrepreneurs-Continuous/dp/0307887898) - Eric Ries describes his failed startup and what he has learned from advising other startups and watch them grow. He's working on a new book now, funded by backers on Kickstarter, so you should [check it out](https://www.kickstarter.com/projects/881308232/only-on-kickstarter-the-leaders-guide-by-eric-ries).
 * [Zero to One: Notes on Startups, or How to Build the Future](http://www.amazon.com/Zero-One-Notes-Startups-Future/dp/0804139296) - Based on Peter Thiel's Stanford course and notes, the book goes through some trends Thiel has seen in the start-ups he invests in.
+* [Venture Capitalists at Work: How VCs Identify and Build Billion-Dollar Successes](http://www.amazon.com/Venture-Capitalists-Work-Billion-Dollar-Successes/dp/1430238372)
 
 #### Communities
 
 * While technically not a book, [Brick By Brick](http://www.communitybuildingguide.com) is an online guide on how to build your own online community.
+
+### Videos
+
+* [tba]
