@@ -1,6 +1,6 @@
-Welcome to the Resources Wiki for Post-DBC Graduates. The Wiki is divided into subsections.
+Welcome to the Resources Wiki for Post-DBC Graduates! Below is a written introduction for anyone whose never been to this Wiki before.
 
-Join our Slack channel, [#Resources](https://reply-all.slack.com/messages/resources/), on [Reply-All](reply-all.slack.com/messages/general/).
+You can join our Slack channel, [#Resources](https://reply-all.slack.com/messages/resources/), on [Reply-All](reply-all.slack.com/messages/general/).
 
 # Resource Sections
 
@@ -14,6 +14,8 @@ Join our Slack channel, [#Resources](https://reply-all.slack.com/messages/resour
 * [[Learning Another Language]]
 * [[Guide for All Developers]]
 * [[Code of Conduct]]
+
+## Introduction
 
 ## Contribution Guide
 
