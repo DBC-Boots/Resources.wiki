@@ -103,3 +103,11 @@ I don't know where to put there (ever-growing) list of books I have about techno
 ##### Entrepreneurship
 
 * <a id="founders-at-work"></a>[Founders At Work](http://www.amazon.com/Founders-Work-Stories-Startups-Early/dp/1430210788) - Jessica Levingston interviews start-up entrepreneurs who grew their companies big. More about business in tech than in the technical details.
+
+##### Start-ups
+
+* [The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses](http://www.amazon.com/The-Lean-Startup-Entrepreneurs-Continuous/dp/0307887898) - Eric Ries describes his failed startup and what he has learned from advising other startups and watch them grow. He's working on a new book now, funded by backers on Kickstarter, so you should [check it out](https://www.kickstarter.com/projects/881308232/only-on-kickstarter-the-leaders-guide-by-eric-ries).
+
+#### Communities
+
+* While technically not a book, [Brick By Brick](http://www.communitybuildingguide.com) is an online guide on how to build your own online community.
