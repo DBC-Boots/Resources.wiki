@@ -94,6 +94,7 @@ Used to be a huge TWiT fan, so I've included some of their best-of shows.
 ### Reading
 
 * [The Pragmatic Programmer](http://www.amazon.com/The-Pragmatic-Programmer-Journeyman-Master/dp/020161622X) - If you didn't read this before or during your DBC experience, you should read this book. It goes through a slew of things you did at DBC like refactoring, testing, DRY, and debugging, but it also has things on estimation, design by contract, and power editing. Basically, it's not a book you read once. You return back to it after working and start to write programs differently after you've worked on a few projects.
+* [Code Complete: A Practical Handbook of Software Construction](http://www.amazon.com/Code-Complete-Practical-Handbook-Construction/dp/0735619670/) - Microsoft's book on writing clean code, over a decade old. Recommended by most programmers I've met.
 * [Coders At Work](http://www.amazon.com/Coders-Work-Reflections-Craft-Programming/dp/1430219483) - Interviews with successful programmers. From the same series as *[Founders At Work](#founders-at-work)*
 
 #### Technology World
