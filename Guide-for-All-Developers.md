@@ -90,6 +90,7 @@ Used to be a huge TWiT fan, so I've included some of their best-of shows.
 #### Other Shows
 
 * [Daily Tech News Show](http://www.dailytechnewsshow.com/)
+* [Foundation](http://foundation.bz/) - A interview series with founders and entrepreneurs. Hosted by [Kevin Rose](https://twitter.com/kevinrose).
 
 ### Reading
 
