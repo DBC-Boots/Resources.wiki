@@ -12,6 +12,10 @@ For all other purposes, this is your section.
 
 `WIP` - Some tips about going to meetups
 
+## Conferences
+
+`WIP` - Tips on going to conferences
+
 ## Managing Connections
 
 A.k.a "The Hustle". It's the art of really making meaningful connections with the people you meet. There's a few rules about managing your connections though, so let's go over some ground rules.
