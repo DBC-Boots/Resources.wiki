@@ -16,6 +16,7 @@ Here is a list of job positions and a deep dive into each role.
 * [Cross Browser Testing](http://crossbrowsertesting.com/) - Free with [Codepen](http://codepen.io/) subscription. Tests over 400 browsers
 * [Saucelabs](https://saucelabs.com/)
 * [BrowserStack](https://www.browserstack.com/)
+* [Ghostlab](http://vanamco.com/ghostlab/)
 * [IE VMs](https://github.com/xdissent/ievms) - Automated Installation of the Microsoft IE App Compat virtual machines (IE Testing). Thanks to [Ryan Spencer](https://twitter.com/ryanjoelspencer), who also says this.
 
 > Microsoft released Windows images just to run versions of IE for developers. IE8 is the newest version that will run on XP so at least grab that. If you want them all, this script does all the installation legwork for you. I installed everything on my Mac and it took up around 50gb, but its so much nicer to work with than browser stack.
