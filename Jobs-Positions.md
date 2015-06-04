@@ -16,6 +16,10 @@ Here is a list of job positions and a deep dive into each role.
 * [Cross Browser Testing](http://crossbrowsertesting.com/) - Free with [Codepen](http://codepen.io/) subscription. Tests over 400 browsers
 * [Saucelabs](https://saucelabs.com/)
 * [BrowserStack](https://www.browserstack.com/)
+* [IE VMs](https://github.com/xdissent/ievms) - Automated Installation of the Microsoft IE App Compat virtual machines (IE Testing). Thanks to [Ryan Spencer](https://twitter.com/ryanjoelspencer), who also says this.
+> Microsoft released Windows images just to run versions of IE for developers. IE8 is the newest version that will run on XP so at least grab that. If you want them all, this script does all the installation legwork for you. I installed everything on my Mac and it took up around 50gb, but its so much nicer to work with than browser stack.
+* [Android Install](http://www.android-x86.org/). Here's Ryan again.
+> I usually test Chrome, Safari, and Firefox in OSX and then check IE10, IE11, and Android Chrome in virtual boxes. You can also use the Chrome extension [Ripple](https://chrome.google.com/webstore/detail/ripple-emulator-beta/geelfhphabnejjhdalkjhgipohgpdnoc), but that is just for simulating mobile sizing, it doesn't actually match the rendering engine.
 
 ## Back-end Developer
 
