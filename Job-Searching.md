@@ -11,3 +11,4 @@ A resources guide to job searching. You will also find success stories here too.
 * [Negotiations](Jobs-Negotiations)
 * [Cold Outreach](Jobs-Cold-Outreach)
 * [Leveraging Social Networks](Jobs-Leveraging-Social-Networks)
+* [Locations](Jobs-Locations)
