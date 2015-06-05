@@ -11,3 +11,7 @@ You couldn't find that Rails job. Aw shucks. But you're in luck. You received a 
 * [CSS for Advanced Beginners](Learning-Advanced-CSS)
 * [Ruby For Advanced Beginners](Learning-Advanced-Ruby)
 * [C#](Learning-C-Sharp)
+
+## Resources
+
+* [Learn X in Y](http://learnxinyminutes.com/) - an tutorial page for many languages including a compendium of resources at the end of the tutorial.
