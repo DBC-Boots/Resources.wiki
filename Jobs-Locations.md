@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Locations**
+> [Wiki](Home) ▸ [[Job Searching]] ▸ **Locations**
 
 # Locations
 
