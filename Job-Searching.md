@@ -12,3 +12,10 @@ A resources guide to job searching. You will also find success stories here too.
 * [Cold Outreach](Jobs-Cold-Outreach)
 * [Leveraging Social Networks](Jobs-Leveraging-Social-Networks)
 * [Locations](Jobs-Locations)
+  * **SF/Bay Area**
+    * [San Francisco](Jobs-SFBayArea-SF)
+    * [Silicon Valley](Jobs-SFBayArea-SV)
+    * [East Bay](Jobs-SFBayArea-EB)
+    * [And The Rest](Jobs-SFBayArea-Other)
+  * **Chicago**
+  * **NYC**
