@@ -11,7 +11,7 @@
 Learning doesn't stop at DBC. Here's some more topics to start tackling for your software career.
 
 * [Upgrade Your Terminal](Guide-Learning-Terminal)
-	* [Bash](Guide-Learning-Terminal-Bash)
+	* [Bash](Guide-Learning-Terminal#bash)
 	* [ZSH](Guide-Learning-Terminal-ZSH)
 	* [Fish](Guide-Learning-Terminal-Fish)
 	* [Vim](Guide-Learning-Terminal-Vim)
