@@ -32,7 +32,7 @@
 At some point, you're going to `ssh` into something, whether it be a virtual machine, a remote server, whatever. And when you want to edit a file, you're going to open up vim. Might as well make it look the way you would in a typical text editor. 
 
 * [Turn on and off syntax](http://www.cyberciti.biz/faq/turn-on-or-off-color-syntax-highlighting-in-vi-or-vim/) via `~/.vimrc`
-* *Vundler* - Package manager for Vim
+* [**Vundle**](https://github.com/gmarik/Vundle.vim) - Package manager for Vim
 
 ### Technical Debt
 
