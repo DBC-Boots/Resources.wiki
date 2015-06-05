@@ -2,6 +2,14 @@
 
 # Silicon Valley
 
+## A Brief History
+
+A hotbed of tech companies, giant and small. The history of semiconductor companies here have given its name in addition to the spirit of entrepreneurship. Growing out of the [Shockley Semiconductor Laboratory](http://en.wikipedia.org/wiki/Shockley_Semiconductor_Laboratory), 8 scientists formed what's considered the first start-up, [Fairchild Semiconductor](http://en.wikipedia.org/wiki/Fairchild_Semiconductor). The companies that have been brought up here since are a mix of notable and unremarkable. See this [Wikipedia](http://en.wikipedia.org/wiki/Silicon_Valley#Notable_companies) article for the notable ones. If you have any interest in the history of the computer (and of Silicon Valley), I suggest you go to the [Computer History Museum](http://www.computerhistory.org/) in Mountain View, which is coincidentally not too far away from the Google Campus.
+
+## Today's Culture
+
+`WIP`
+
 ## Videos
 
 * VC Chamath Palihapitiya talks of the lack of innovation in Silicon Valley
