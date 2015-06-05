@@ -15,6 +15,12 @@ Learning doesn't stop at DBC. Here's some more topics to start tackling for your
 	* [ZSH](Guide-Learning-Terminal-ZSH)
 	* [Fish](Guide-Learning-Terminal-Fish)
 	* [Vim](Guide-Learning-Terminal-Vim)
+* [Technical Debt](Guide-Learning-Tech-Debt)
+* [Git Workflow](Guide-Learning-Tech-Debt)
+* [Design by Contract](Guide-Learning-Tech-Debt)
+* [OO & OOD](Guide-Learning-OO)
+	* [SOLID Principles](Guide-Learning-OO-SOLID)
+	* [Object Interfaces](Guide-Learning-OO-Interfaces)
 
 
 ## More Things to Learn
