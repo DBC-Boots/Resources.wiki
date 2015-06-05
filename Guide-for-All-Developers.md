@@ -19,8 +19,8 @@ Learning doesn't stop at DBC. Here's some more topics to start tackling for your
 * [Git Workflow](Guide-Learning-Git-Workflow)
 * [Design by Contract](Guide-Learning-DBC)
 * [OO & OOD](Guide-Learning-OO)
-	* [SOLID Principles](Guide-Learning-OO#solid)
-	* [Object Interfaces](Guide-Learning-OO#interfaces)
+	* [SOLID Principles](Guide-Learning-OO#solid-principles)
+	* [Object Interfaces](Guide-Learning-OO#object-interfaces)
 
 ## Additional Resources
 
