@@ -20,6 +20,9 @@
 
 `WIP`
 
+* [Oh-my-zsh]()
+* [Pretzo](https://github.com/sorin-ionescu/prezto) - A more lightweight OMZ (Thanks to [Stefano](https://twitter.com/stefanoschiavi)). [The difference between OMZ and Pretzo](https://github.com/sorin-ionescu/prezto/issues/611).
+
 #### Fish
 
 `WIP`
