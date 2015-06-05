@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [Locations](Jobs-Locations) ▸ **Silicon Valley**
+> [Wiki](Home) ▸ [[Job Searching]] ▸ [Locations](Jobs-Locations) ▸ **Silicon Valley**
 
 # Silicon Valley
 
