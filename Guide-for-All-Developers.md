@@ -22,35 +22,6 @@ Learning doesn't stop at DBC. Here's some more topics to start tackling for your
 	* [SOLID Principles](Guide-Learning-OO#solid)
 	* [Object Interfaces](Guide-Learning-OO#interfaces)
 
-
-## More Things to Learn
-
-### Upgrading Your Terminal
-
-#### Bash
-
-`WIP`
-
-* [Bash Autocomplete for Git](http://code-worrier.com/blog/autocomplete-git/)
-
-#### ZSH
-
-`WIP`
-
-* [Oh-my-zsh]()
-* [Pretzo](https://github.com/sorin-ionescu/prezto) - A more lightweight OMZ (Thanks to [Stefano](https://twitter.com/stefanoschiavi)). [The difference between OMZ and Pretzo](https://github.com/sorin-ionescu/prezto/issues/611).
-
-#### Fish
-
-`WIP`
-
-#### Vim
-
-At some point, you're going to `ssh` into something, whether it be a virtual machine, a remote server, whatever. And when you want to edit a file, you're going to open up vim. Might as well make it look the way you would in a typical text editor. 
-
-* [Turn on and off syntax](http://www.cyberciti.biz/faq/turn-on-or-off-color-syntax-highlighting-in-vi-or-vim/) via `~/.vimrc`
-* [**Vundle**](https://github.com/gmarik/Vundle.vim) - Package manager for Vim
-
 ### Technical Debt
 
 One of the most important ideas when working on a project is the idea of `technical debt`. When you start coding on a project, you make decisions at certain points that will incur some revisiting at a later point in time. If you don't take the time after coding a certain feature, or before the code goes into production, and address these things, whether it be to optimize an algorithm that's slowing down a system, or writing a necessary test you skipped over, you pay the consequences, sometimes severely, later on.
