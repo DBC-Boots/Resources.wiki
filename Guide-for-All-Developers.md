@@ -6,6 +6,17 @@
 
 > When I first started working, there were so many factors around writing code that I didn’t know, that it was hard for me to focus on coding itself. Learning the domain model, estimation, design collaboration, git flow, and a deployment process, all while trying to show your technical worth can be hard. It took me months to learn all these little skills, but if you can learn some of them before entering the workforce, you can really hit the ground running! Not only that, but you’ll be able to talk about them knowledgeably at an interview, improving your chances of getting hired.
 
+## Continual Learning
+
+Learning doesn't stop at DBC. Here's some more topics to start tackling for your software career.
+
+* [Upgrade Your Terminal](Guide-Learning-Terminal)
+	* [Bash](Guide-Learning-Terminal-Bash)
+	* [ZSH](Guide-Learning-Terminal-ZSH)
+	* [Fish](Guide-Learning-Terminal-Fish)
+	* [Vim](Guide-Learning-Terminal-Vim)
+
+
 ## More Things to Learn
 
 ### Upgrading Your Terminal
