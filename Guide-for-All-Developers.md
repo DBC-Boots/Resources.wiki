@@ -12,9 +12,9 @@ Learning doesn't stop at DBC. Here's some more topics to start tackling for your
 
 * [Upgrade Your Terminal](Guide-Learning-Terminal)
 	* [Bash](Guide-Learning-Terminal#bash)
-	* [ZSH](Guide-Learning-Terminal#ZSH)
-	* [Fish](Guide-Learning-Terminal#Fish)
-	* [Vim](Guide-Learning-Terminal#Vim)
+	* [ZSH](Guide-Learning-Terminal#zsh)
+	* [Fish](Guide-Learning-Terminal#fish)
+	* [Vim](Guide-Learning-Terminal#vim)
 * [Technical Debt](Guide-Learning-Tech-Debt)
 * [Git Workflow](Guide-Learning-Tech-Debt)
 * [Design by Contract](Guide-Learning-Tech-Debt)
