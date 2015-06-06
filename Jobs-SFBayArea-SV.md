@@ -12,6 +12,8 @@ The companies that have been brought up here since are a mix of notable and unre
 
 `WIP`
 
+Talk to anyone senior here today, and the echoes of the [Dot-Com Bubble](http://en.wikipedia.org/wiki/Dot-com_bubble) are still felt today (15 years ago now). The crazy investments of those times are gone, although talk to a few and they would say it's happening again today. None-the-less, the Venture Capital (VC) game is still crazy here where you'll find start-ups everywhere for just about everything, you'd think. Especially the start-ups that don't seem to have business plans. 
+
 ## Videos
 
 * VC Chamath Palihapitiya talks of the lack of innovation in Silicon Valley
