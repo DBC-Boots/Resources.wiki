@@ -32,7 +32,7 @@ The companies that have been brought up here since are a mix of notable and unre
 
 ## Books
 
-* [Steve Jobs](http://www.amazon.com/Steve-Jobs-Walter-Isaacson/dp/1451648545)
-* [The Innovators: How a Group of Hackers, Geniuses, and Geeks Created the Digital Revolution](http://www.amazon.com/Innovators-Hackers-Geniuses-Created-Revolution/dp/147670869X)
+* [Steve Jobs](http://www.amazon.com/Steve-Jobs-Walter-Isaacson/dp/1451648545) - The Biography of Steve Jobs by Walter Isaacson. Isaacson spent the last few years interviewing Jobs, having exclusive conversations that no one else in the press had. If you haven't read any other biographies from Isaacson, he really does his homework, trying to find all angles, while telling a compelling story. 
+* [The Innovators: How a Group of Hackers, Geniuses, and Geeks Created the Digital Revolution](http://www.amazon.com/Innovators-Hackers-Geniuses-Created-Revolution/dp/147670869X) - Another book from Walter Isaacson about how innovation in the past century happened in teams, not as individual contributors. Particularly, Isaacson covers the invention of the computer and related technologies, and tries not to skimp on details. It covers the beginnings of Silicon Valley and worth a read for anyone interested in the technology we use everyday.
 * [Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future](http://www.amazon.com/Elon-Musk-SpaceX-Fantastic-Future/dp/0062301233)
 * [In The Plex: How Google Thinks, Works, and Shapes Our Lives](http://www.amazon.com/Plex-Google-Thinks-Works-Shapes/dp/1416596585)
