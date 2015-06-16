@@ -2,6 +2,8 @@
 
 # Upgrading Your Terminal
 
+* [The Art of the Command Line](https://github.com/jlevy/the-art-of-command-line) - One of the best guides out there for learning your command line like the back of your hand. No really, if you think you're great with the command line now, think again. Points you in the direction of what you should learn, but not so great in actually teaching it.
+
 ## Bash
 
 `WIP`
