@@ -33,7 +33,7 @@ This is a collection of useful resources that [Stefano](https://github.com/stefa
      a cool side by side comparison between JavaScript, PHP, Python, Ruby
 *   [bento.io](http://bento.io)
 *   knock out some of these in python:
-    *   [exorcism.io](www.exercism.io/)
+    *   [exorcism.io](http://www.exercism.io/)
     *   [project euler](https://projecteuler.net/)
 
 ### Courses
