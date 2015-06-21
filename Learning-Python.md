@@ -81,12 +81,12 @@ If you're learning your first programming language these books were written with
 
 #### Videos, screencasts and presentations
 
-* Videos from conferences and meetups along with screencasts are listed on the best Python videos page.
+* Videos from conferences and meetups along with screencasts are listed on the [best Python videos page](http://www.fullstackpython.com/best-python-videos.html).
 
 #### Curated Python packages lists
 
-* awesome-python is an incredible list of Python frameworks, libraries and software. I wish I had this page when I was just getting started.
-* easy-python is like awesome-python although instead of just a Git repository this site is in the Read the Docs format.
+* [awesome-python](https://github.com/vinta/awesome-python) is an incredible list of Python frameworks, libraries and software. I wish I had this page when I was just getting started.
+* [easy-python](http://easy-python.readthedocs.org/en/latest/) is like awesome-python although instead of just a Git repository this site is in the Read the Docs format.
 
 #### Newsletters
 
