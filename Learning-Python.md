@@ -54,13 +54,13 @@ If you're learning your first programming language these books were written with
 * [Learn Python the Hard Way](http://learnpythonthehardway.org/book/) is a free book by Zed Shaw.
 * [Dive into Python 3](http://www.diveinto.org/python3/) is an open source book provided under the Creative Commons license and available in HTML or PDF form.
 * [Python for You and Me](http://pymbook.readthedocs.org/en/latest/) (pym) is an online book for people completely unfamiliar with the Python programming language.
-* While not Python-specific, Mozilla put together a Learning the Web tutorial for beginners and intermediate web users who want to build websites. It's worth a look from a general web development perspective.
-* A Byte of Python is a beginner's tutorial for the Python language.
-* Code Academy has a Python track for people completely new to programming.
-* Introduction to Programming with Python goes over the basic syntax and control structures in Python. The free book has numerous code examples to go along with each topic.
-* Google put together a great compilation of materials and subjects you should read and learn from if you want to be a professional programmer. Those resources are useful not only for Python beginners but any developer who wants to have a strong professional career in software.
-* The O'Reilly book Think Python: How to Think Like a Computer Scientist is available in HTML form for free on the web.
-* Python Practice Book is a book of Python exercises to help you learn the basic language syntax.
+* While not Python-specific, Mozilla put together a [Learning the Web](https://developer.mozilla.org/en-US/Learn) tutorial for beginners and intermediate web users who want to build websites. It's worth a look from a general web development perspective.
+* [A Byte of Python](http://www.swaroopch.com/notes/python/) is a beginner's tutorial for the Python language.
+* Code Academy has a [Python track](http://www.codecademy.com/tracks/python) for people completely new to programming.
+* [Introduction to Programming with Python](http://opentechschool.github.io/python-beginners/en/index.html) goes over the basic syntax and control structures in Python. The free book has numerous code examples to go along with each topic.
+* Google put together a great compilation of materials and subjects you should read and learn from if you want to be a [professional programmer](https://www.google.com/about/careers/students/guide-to-technical-development.html). Those resources are useful not only for Python beginners but any developer who wants to have a strong professional career in software.
+* The O'Reilly book [Think Python: How to Think Like a Computer Scientist](http://greenteapress.com/thinkpython/html/index.html) is available in HTML form for free on the web.
+* [Python Practice Book](http://anandology.com/python-practice-book/index.html) is a book of Python exercises to help you learn the basic language syntax.
 * Looking for ideas about what projects to use to learn to code? Check out this list of 5 programming project for Python beginners.
 * I wrote a quick blog post on learning Python that non-technical folks trying to learn to program may find useful.
 
