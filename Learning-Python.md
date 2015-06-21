@@ -48,12 +48,12 @@ This is a collection of useful resources that [Stefano](https://github.com/stefa
 
 If you're learning your first programming language these books were written with you in mind. Developers learning Python as a second or later language should skip down to the next section for "experienced developers".
 
-* To get an introduction to Python, Django and Flask at the same time, consider purchasing the Real Python course by Fletcher, Michael and Jeremy.
-* This short 5 minute video explains why it's better to think of projects you'd like to build and problems you want to solve with programming. Start working on those projects and problems rather than jumping into a specific language that's recommended to you by a friend.
-* If you've never programmed before check out the Getting Started page on Learn To Code with Me by Laurence Bradford. She's done an incredible job of breaking down the steps beginners should take when they're uncertain about where to begin.
-* Learn Python the Hard Way is a free book by Zed Shaw.
-* Dive into Python 3 is an open source book provided under the Creative Commons license and available in HTML or PDF form.
-* Python for You and Me (pym) is an online book for people completely unfamiliar with the Python programming language.
+* To get an introduction to Python, Django and Flask at the same time, consider purchasing the [Real Python](https://realpython.com/?utm_source=fsp&utm_medium=promo&utm_campaign=bestresources) course by Fletcher, Michael and Jeremy.
+* This [short 5 minute video](https://www.youtube.com/watch?v=mvK0UzFNw1Q) explains why it's better to think of projects you'd like to build and problems you want to solve with programming. Start working on those projects and problems rather than jumping into a specific language that's recommended to you by a friend.
+* If you've never programmed before check out the [Getting Started](http://learntocodewith.me/getting-started/) page on [Learn To Code with Me](http://learntocodewith.me/) by [Laurence Bradford](https://twitter.com/lebdev). She's done an incredible job of breaking down the steps beginners should take when they're uncertain about where to begin.
+* [Learn Python the Hard Way](http://learnpythonthehardway.org/book/) is a free book by Zed Shaw.
+* [Dive into Python 3](http://www.diveinto.org/python3/) is an open source book provided under the Creative Commons license and available in HTML or PDF form.
+* [Python for You and Me](http://pymbook.readthedocs.org/en/latest/) (pym) is an online book for people completely unfamiliar with the Python programming language.
 * While not Python-specific, Mozilla put together a Learning the Web tutorial for beginners and intermediate web users who want to build websites. It's worth a look from a general web development perspective.
 * A Byte of Python is a beginner's tutorial for the Python language.
 * Code Academy has a Python track for people completely new to programming.
