@@ -72,12 +72,12 @@ If you're learning your first programming language these books were written with
 * How to Develop Quality Python Code is a good read to begin learning about development environments, application dependencies and project structure.
 
 #### Beyond the basics
-* The Python Ecosystem: An Introduction provides context for virtual machines, Python packaging, pip, virutalenv and many other topics after learning the basic Python syntax.
-* The Python Subreddit rolls up great Python links and has an active community ready to answer questions from beginners and advanced Python developers alike.
-* Good to Great Python Reads is a collection of intermediate and advanced Python articles around the web focused on nuances and details of the Python language itself.
-* The blog Free Python Tips provides posts on Python topics as well as news for the Python ecosystem.
-* Python Books is a collection of freely available books on Python, Django, and data analysis.
-* Python IAQ: Infrequently Asked Questions is a list of quirky queries on rare Python features and why certain syntax was or was not built into the language.
+* [The Python Ecosystem: An Introduction](http://mirnazim.org/writings/python-ecosystem-introduction/) provides context for virtual machines, Python packaging, pip, virutalenv and many other topics after learning the basic Python syntax.
+* The [Python Subreddit](http://www.reddit.com/r/python) rolls up great Python links and has an active community ready to answer questions from beginners and advanced Python developers alike.
+* [Good to Great Python Reads](http://jessenoller.com/good-to-great-python-reads/) is a collection of intermediate and advanced Python articles around the web focused on nuances and details of the Python language itself.
+* The blog [Free Python Tips](http://freepythontips.wordpress.com/) provides posts on Python topics as well as news for the Python ecosystem.
+* [Python Books](http://pythonbooks.revolunet.com/) is a collection of freely available books on Python, Django, and data analysis.
+* [Python IAQ: Infrequently Asked Questions](http://norvig.com/python-iaq.html) is a list of quirky queries on rare Python features and why certain syntax was or was not built into the language.
 
 #### Videos, screencasts and presentations
 
