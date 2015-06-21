@@ -61,8 +61,8 @@ If you're learning your first programming language these books were written with
 * Google put together a great compilation of materials and subjects you should read and learn from if you want to be a [professional programmer](https://www.google.com/about/careers/students/guide-to-technical-development.html). Those resources are useful not only for Python beginners but any developer who wants to have a strong professional career in software.
 * The O'Reilly book [Think Python: How to Think Like a Computer Scientist](http://greenteapress.com/thinkpython/html/index.html) is available in HTML form for free on the web.
 * [Python Practice Book](http://anandology.com/python-practice-book/index.html) is a book of Python exercises to help you learn the basic language syntax.
-* Looking for ideas about what projects to use to learn to code? Check out this list of 5 programming project for Python beginners.
-* I wrote a quick blog post on learning Python that non-technical folks trying to learn to program may find useful.
+* Looking for ideas about what projects to use to learn to code? Check out [this list of 5 programming project for Python beginners](https://medium.com/learning-journalism-tech/five-mini-programming-projects-for-the-python-beginner-21492f6ce0f3).
+* I wrote a quick blog post on [learning Python](http://www.mattmakai.com/learning-python-for-non-developers.html) that non-technical folks trying to learn to program may find useful.
 
 #### Experienced developers new to Python
 
