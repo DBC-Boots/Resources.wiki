@@ -90,6 +90,6 @@ If you're learning your first programming language these books were written with
 
 #### Newsletters
 
-* Python Weekly is a free weekly roundup of the latest Python articles, videos, projects and upcoming events.
-* PyCoder's Weekly is another great free weekly email newsletter similar to Python Weekly. The best resources are generally covered in both newsletters but they often cover different articles and projects from around the web.
-* Import Python is a newer newsletter thank Python Weekly and PyCoder's Weekly. So far I've found this newsletter covers different sources from other newsletters. It's well worth subscribing to all three so you don't miss anything.
+* [Python Weekly](http://www.pythonweekly.com/) is a free weekly roundup of the latest Python articles, videos, projects and upcoming events.
+* [PyCoder's Weekly](http://pycoders.com/) is another great free weekly email newsletter similar to Python Weekly. The best resources are generally covered in both newsletters but they often cover different articles and projects from around the web.
+* [Import Python](http://importpython.com/newsletter/) is a newer newsletter thank Python Weekly and PyCoder's Weekly. So far I've found this newsletter covers different sources from other newsletters. It's well worth subscribing to all three so you don't miss anything.
