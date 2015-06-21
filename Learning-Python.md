@@ -66,10 +66,10 @@ If you're learning your first programming language these books were written with
 
 #### Experienced developers new to Python
 
-* Learn Python in y minutes provides a whirlwind tour of the Python language. The guide is especially useful if you're coming in with previous software development experience and want to quickly grasp how the language is structured.
-* Python for you and me is an approachable book with sections for Python syntax and the major language constructs. The book also contains a short guide at the end to get programmers to write their first Flask web application.
-* Kenneth Reitz's The Hitchhiker’s Guide to Python contains a wealth of information both on the Python programming language and the community.
-* How to Develop Quality Python Code is a good read to begin learning about development environments, application dependencies and project structure.
+* [Learn Python in y minutes](http://learnxinyminutes.com/docs/python/) provides a whirlwind tour of the Python language. The guide is especially useful if you're coming in with previous software development experience and want to quickly grasp how the language is structured.
+* [Python for you and me](http://pymbook.readthedocs.org/en/latest/) is an approachable book with sections for Python syntax and the major language constructs. The book also contains a short guide at the end to get programmers to write their first Flask web application.
+* Kenneth Reitz's [The Hitchhiker’s Guide to Python](http://docs.python-guide.org/en/latest/) contains a wealth of information both on the Python programming language and the community.
+* [How to Develop Quality Python Code](https://districtdatalabs.silvrback.com/how-to-develop-quality-python-code) is a good read to begin learning about development environments, application dependencies and project structure.
 
 #### Beyond the basics
 * [The Python Ecosystem: An Introduction](http://mirnazim.org/writings/python-ecosystem-introduction/) provides context for virtual machines, Python packaging, pip, virutalenv and many other topics after learning the basic Python syntax.
