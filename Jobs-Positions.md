@@ -50,6 +50,7 @@ TODO: Talk about Mastery
 * [Weekly Re-design Challenge](https://medium.com/weekly-redesign-challenge) - [Evan Dinsmore's](https://twitter.com/evandinsmore) articles on taking some popular application and redesigning it, once a week. Not updated anymore, but still valuable.
 * [Hack Design](https://hackdesign.org/) - Follow a 52 week course via email of the fundamentals of design, curated by top designers around the world.
 * [Level Up! - Web Design & Development Newsletter](http://tinyletter.com/levelupnewsletter) by [Ricardo Zea](https://twitter.com/ricardozea)
+* [Death to the Stock Photo](http://deathtothestockphoto.com/) - Thanks and credits to [Corey Nilan](https://github.com/cen10)
 
 ## UI/UX
 
