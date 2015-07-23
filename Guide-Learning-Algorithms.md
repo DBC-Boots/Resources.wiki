@@ -1,4 +1,6 @@
-# Algorithms
+> [Wiki](Home) ▸ [[Guide for All Developers]] ▸ **Deep Dive - Algorithms**
+
+# Deep Dive - Algorithms
 
 The following list is taken from DBC grad [Mai Nguygen](https://twitter.com/mxngyn)'s [Resources Repo](https://github.com/mxngyn/resources).
 
