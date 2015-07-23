@@ -28,12 +28,14 @@ Learning doesn't stop at DBC. Here's some more topics to start tackling for your
 ### Blogs
 
 * [Hacker News](https://news.ycombinator.com/news) - Not technically a blog, but social news for software developers. Has taken the place of so many predecessors like [Slashdot](http://slashdot.org/)
+* [Engineering Blogs](https://github.com/kilimchoi/engineering-blogs) - A super list of Engineering Firm's blogs that has something for everyone, no matter if you're a data scientist, a front-end developer, or a designer. Credits to [Oli Treadwell](https://github.com/olitreadwell) for finding this resource.
 
 ### Websites
 
 * [Insights Data Engineering](http://insightdataengineering.com/blog/pipeline_map.html) - Webpage describing more technology tools, like file systems and nosql databases.
 * [Startup Stash](http://startupstash.com/) - A curated directory of resources & tools to help you build your Startup
 * [Bento](https://www.bento.io/) - Learn to code and what to code next - a grid of technologies and tools to research to learn as a developer.
+* [Sliced Ham](http://www.slicedham.co/) - Engineering stories voted up and down like Reddit.
 
 ### Podcasts
 
