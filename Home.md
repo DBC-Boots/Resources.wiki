@@ -6,7 +6,7 @@ You can join our Slack channel, [#Resources](https://reply-all.slack.com/message
 
 * [[Job Searching]]
 * [[Finding Your Niche]] - Highlighting Different Job Categories 
-* [[Hiring]]
+* [[Hiring]] - Open Positions
 * [[Work]]
 * [[Speaking]]
 * [[Organizing Meetups]]
