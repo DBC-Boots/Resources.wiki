@@ -19,6 +19,8 @@
 ## Working Remotely
 
 * [Remotive](http://jobs.remotive.io/) - Job listing board for remote work
+* [Remote Work Hunt](http://www.remoteworkhunt.com/) - Job Listing board for remote work (at great companies)
+* [Remote Year](http://www.remoteyear.com/) - Read about folks who travel and work remotely
 
 ## Getting a visa sponsorship
 
