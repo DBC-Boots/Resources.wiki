@@ -19,3 +19,7 @@
 ## Working Remotely
 
 *TBA*
+
+## Getting a visa sponsorship
+
+* [Jobs In Tech](http://www.jobsintech.io/) - Job postings for those looking for remote or work that sponsors you. Especially good if you're looking to work in the US for H1B status.
