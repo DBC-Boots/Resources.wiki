@@ -19,3 +19,7 @@ This entire section is thanks to [Mai Nguyen](https://github.com/mxngyn/) from h
 *   [Ruby and Ruby on Rails Interview Questions and Answers](http://anilpunjabi.tumblr.com/post/25948339235/ruby-and-rails-interview-questions-and-answers)
 *   [22 Great JavaScript Interview Questions](http://www.toptal.com/javascript/interview-questions)
 *   [Top 85 JavaScript Questions](http://career.guru99.com/top-85-javascript-interview-questions/)
+
+## Whiteboarding
+
+*   [Stop Whiteboarding](https://medium.com/@gregorymazurek/stop-whiteboarding-8ed99abfdc12) - [Gregory Mazurek](https://twitter.com/GregoryMazurek), engineer at [Gilt](http://www.gilt.com/), writes from the company's perspective on asking better interview questions
