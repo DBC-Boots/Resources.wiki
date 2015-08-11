@@ -4,7 +4,20 @@
 
 * [Editing your hosts file](http://www.tekrevue.com/tip/edit-hosts-file-mac-os-x/)
 
-Your hosts file is located in this directory if you're using OSX
+For OSX, your hosts file is located in the following directory:
+
+```shell
+/private/etc/hosts
+```
+
+Each line displays a new host. They are in the format of {host port} [SPACE] {host name}
+
+**Example:**
+
+```
+127.0.0.1			localhost
+255.255.255.255			broadcasthost
+```
 
 ## Vagrant (TODO)
 
