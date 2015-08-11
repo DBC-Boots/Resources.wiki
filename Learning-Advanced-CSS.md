@@ -43,6 +43,11 @@ anything you can imagine!
 ### Design Guidelines
 
 * [Google's Material Design](https://www.google.com/design/spec/material-design/introduction.html)
+
+## SVG
+
+* [SVG Immersion Podcast](http://svgimmersion.com/) - Rob Levin interviews experts in the field about SVG.
+
 ## Talks
 
 * [Jen Simmons: Getting Out of Our Ruts](https://www.youtube.com/watch?v=kRYrbcGWjzU). [Same talk, but more recent](https://www.youtube.com/watch?v=ZNpn7FBp_9U).
