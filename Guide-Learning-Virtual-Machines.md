@@ -29,7 +29,7 @@ Each line displays a new host. They are in the format of {host port} [SPACE] {ho
 
 * [Review: Puppet vs. Chef vs. Ansible vs. Salt](http://www.infoworld.com/article/2609482/data-center/data-center-review-puppet-vs-chef-vs-ansible-vs-salt.html)
 
-### Ansible
-### Chef
-### Puppet
-### Salt
+### Ansible (TODO)
+### Chef (TODO)
+### Puppet (TODO)
+### Salt (TODO)
