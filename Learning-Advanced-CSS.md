@@ -2,6 +2,8 @@
 
 # CSS for Advanced Beginners
 
+## Browser Support
+* [Can I Use](http://caniuse.com/) is the place to find out which browsers supports specific CSS features
 ## CSS preprocessors
 
 ### [Sass](http://sass-lang.com/)
@@ -25,11 +27,22 @@
 you to automate vendor prefixing, create your own properties, inline images,
 anything you can imagine!
 
+## CSS Processing
+
+**Prefix**
+
+* [Should I Prefix](http://shouldiprefix.com/) - Should you prefix your CSS feature, Thanks to Oli
+* [Autoprefixer](https://github.com/postcss/autoprefixer) - Automated way to prefix your CSS
+
+**Minification**
 ## Frameworks
 
 * Twitter's [Bootstrap](http://getbootstrap.com/)
 * Zurb's [Foundation](http://foundation.zurb.com/)
 
+### Design Guidelines
+
+* [Google's Material Design](https://www.google.com/design/spec/material-design/introduction.html)
 ## Talks
 
 * [Jen Simmons: Getting Out of Our Ruts](https://www.youtube.com/watch?v=kRYrbcGWjzU). [Same talk, but more recent](https://www.youtube.com/watch?v=ZNpn7FBp_9U).
