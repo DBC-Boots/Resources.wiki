@@ -22,6 +22,7 @@ Learning doesn't stop at DBC. Here's some more topics to start tackling for your
 	* [SOLID Principles](Guide-Learning-OO#solid-principles)
 	* [Object Interfaces](Guide-Learning-OO#object-interfaces)
 * [Deep Dive - Algorithms](Guide-Learning-Algorithms)
+* [Virtual Machines](Guide-Learning-Virtual-Machines)
 
 ## Additional Resources
 
