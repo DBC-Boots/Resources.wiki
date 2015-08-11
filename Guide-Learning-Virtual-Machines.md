@@ -15,8 +15,8 @@ Each line displays a new host. They are in the format of {host port} [SPACE] {ho
 **Example:**
 
 ```
-127.0.0.1			localhost
-255.255.255.255			broadcasthost
+127.0.0.1 localhost
+255.255.255.255	broadcasthost
 ```
 
 ## Vagrant (TODO)
