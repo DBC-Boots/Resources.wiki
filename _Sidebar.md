@@ -7,7 +7,7 @@
 * [Negotiations](Jobs-Negotiations)
 * [Cold Outreach](Jobs-Cold-Outreach)
 * [Leveraging Social Networks](Jobs-Leveraging-Social-Networks)
-* [Locations](Jobs-Locations) - Things You Should Know About The Area
+* [Locations](Jobs-Locations)
 
 ### [[Finding Your Niche]]
 ### [[Hiring]]
