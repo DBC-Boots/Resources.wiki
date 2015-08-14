@@ -1,7 +1,7 @@
 # [[Home]]
 ## [[Job Searching]]
-## [[Finding Your Niche]] - Highlighting Different Job Categories 
-## [[Hiring]] - Open Positions
+## [[Finding Your Niche]]
+## [[Hiring]]
 ## [[Work]]
 ## [[Speaking]]
 ## [[Organizing Meetups]]
