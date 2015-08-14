@@ -7,8 +7,8 @@
 Stephanie Chou gave a survey out a few months ago.
 
 Here's a summary of those results as of August 13th, 2015
-Summary of responses so farAverage Salaries    $72,231.24
-Bay Area    $100,600.00
+
+
 Chicago    $72,000.00
 East Coast    $59,146.67
 International    $43,624.00
@@ -21,8 +21,8 @@ non-negotiators    $78,136.00
 
 | Factor          | Stat          | 
 | --------------- | ------------- | 
-| Average Salaries| right-aligned | 
-| Bay Area        | centered      | 
+| Average Salaries| $72,231.24    | 
+| Bay Area        | $100,600.00   | 
 | Chicago   | are neat      |
 | Chicago   | are neat      |
 | Chicago   | are neat      |
