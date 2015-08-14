@@ -7,11 +7,6 @@
 * [Cold Outreach](Jobs-Cold-Outreach)
 * [Leveraging Social Networks](Jobs-Leveraging-Social-Networks)
 * [Locations](Jobs-Locations) - Things You Should Know About The Area
-  * **SF/Bay Area**
-    * [San Francisco](Jobs-SFBayArea-SF)
-    * [Silicon Valley](Jobs-SFBayArea-SV)
-  * **Chicago**
-  * **NYC**
 ### [[Finding Your Niche]]
 ### [[Hiring]]
 ### [[Work]]
