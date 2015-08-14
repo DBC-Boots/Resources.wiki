@@ -29,6 +29,7 @@ Also, [Lauren Scott](https://twitter.com/devdame) and [Celeen Rusk](https://twit
 ### Articles
 
 * [Salary Negotiation: Make More Money, Be More Valued](http://www.kalzumeus.com/2012/01/23/salary-negotiation/) - Super lengthy but useful article about salary negotiation. Thanks to [Gabriela Voicu](https://twitter.com/gabi__voicu) who mentioned this on the Slack channel. Here's Gabi. "let me bring it up again. check glassdoor. READ THIS"
+* [Engineering Salaries Reviewed](http://rivierapartners.com/engineering-salaries-reviewed-2/) - [Jared Daugherty](https://twitter.com/jaredmdaugherty) says, "recent salary data for SF bay area (the third chart includes junior devs)".
 
 ### Books
 
