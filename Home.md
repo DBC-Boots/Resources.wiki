@@ -1,5 +1,7 @@
 Welcome to the Resources Wiki for Post-DBC Graduates! Below is a written introduction for anyone whose never been to this Wiki before.
 
+Stay in touch with alumni! There are official alumni newsletters for each location. Contact your location's contact that coordinates alumni activities.
+
 You can join our Slack channel, [#Resources](https://reply-all.slack.com/messages/resources/), on [Reply-All](https://reply-all.slack.com/messages/general/).
 
 # Resource Sections
