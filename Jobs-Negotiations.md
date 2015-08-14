@@ -9,19 +9,19 @@ Stephanie Chou gave a survey out a few months ago. You can still fill out your [
 Here's a summary of those results as of August 13th, 2015
 
 
-| Factor                | Stat        | 
-| --------------------- | ----------- | 
-| Average Salaries			|	$72,231.24  | 
-| Bay Area        			| $100,600.00	| 
-| Chicago 							| $72,000.00 	| 
-| East Coast 						| $59,146.67 	| 
-| International 				| $43,624.00 	| 
-| Male 									| $76,756.80 	| 
-| Non-Male 							| $72,020.00 	| 
-| Negotiators 					| $72,526.22 	| 
-| non-negotiators 			| $78,136.00 	| 
-| %male negotiated 			| 55.56% 		 	| 
-| %non-male negotiated 	| 50.00% 		 	| 
+| Factor                | Stat          | 
+| --------------------- | ------------- | 
+| Average Salaries	| $72,231.24    | 
+| Bay Area       	| $100,600.00	| 
+| Chicago 		| $72,000.00 	| 
+| East Coast 		| $59,146.67 	| 
+| International 	| $43,624.00 	| 
+| Male 			| $76,756.80 	| 
+| Non-Male 		| $72,020.00 	| 
+| Negotiators 		| $72,526.22 	| 
+| non-negotiators 	| $78,136.00 	| 
+| %male negotiated 	| 55.56% 	| 
+| %non-male negotiated 	| 50.00%        | 
 
 
 ## Resources
