@@ -6,6 +6,10 @@
 
 ## Resources
 
+### Articles
+
+* [Salary Negotiation: Make More Money, Be More Valued](http://www.kalzumeus.com/2012/01/23/salary-negotiation/) - Super lengthy but useful article about salary negotiation. Thanks to [Gabriela Voicu](https://twitter.com/gabi__voicu) who mentioned this on the Slack channel. Here's Gabi. "let me bring it up again. check glassdoor. READ THIS"
+
 ### Books
 
 * [The 7 Habits of Highly Effective People: Powerful Lessons in Personal Change](http://www.amazon.com/The-Habits-Highly-Effective-People/dp/1451639619)
