@@ -4,7 +4,7 @@
 
 `WIP` - This section will discuss how to negotiate with your potential employers, boss, working up the corporate ladder, etc.
 
-Stephanie Chou gave a survey out a few months ago. You can still fill out your [dd](https://docs.google.com/forms/d/1Adve30xKqB4eFZ73IbpKQIUbAdgz2YBl0SPboIXaerE)
+Stephanie Chou gave a survey out a few months ago. It's an anonymous survey, and you should contribute to it when you land your first job. [Google Sheets Survey](https://docs.google.com/forms/d/1Adve30xKqB4eFZ73IbpKQIUbAdgz2YBl0SPboIXaerE)
 
 Here's a summary of those results as of August 13th, 2015
 
@@ -23,7 +23,7 @@ Here's a summary of those results as of August 13th, 2015
 | %male negotiated 	| 55.56% 	| 
 | %non-male negotiated 	| 50.00%        | 
 
-
+Also, [Lauren Scott](https://twitter.com/devdame) and [Celeen Rusk](https://twitter.com/celeenr) are building a web app for this project. We'll include a link to the open source project's Github page and website when it's ready.
 ## Resources
 
 ### Articles
