@@ -37,6 +37,7 @@ Some pages are name spaced according to its section. Here are the known Name Spa
 
 - **Job Searching** -> Jobs-[*name of page*]
 - **Learning Another Language** -> Language-[*name of page*]
+- **Learning Guides** -> Guide-Learning-[*name of topic*]
 
 ### Edit Message
 
