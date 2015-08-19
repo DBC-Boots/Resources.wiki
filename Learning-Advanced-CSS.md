@@ -4,14 +4,15 @@
 
 ## Browser Support
 * [Can I Use](http://caniuse.com/) is the place to find out which browsers supports specific CSS features
+
 ## CSS preprocessors
 
 ### [Sass](http://sass-lang.com/)
 
 #### Sass Libraries
 
-* Compass
-* Bourbon
+* [Compass](http://compass-style.org/)
+* [Bourbon](http://bourbon.io/)
 
 ### [Less.js](http://lesscss.org/)
 
