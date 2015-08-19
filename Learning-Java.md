@@ -5,6 +5,7 @@
 ## Guides
 
 * [A Quick, Painless Introduction to the Java Programming Language](http://heather.cs.ucdavis.edu/~matloff/Java/JavaIntro.html)
+* [MIT Open Courseware's Introduction to Programming in Java](http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-092-introduction-to-programming-in-java-january-iap-2010/)
 
 ## JVM
 
