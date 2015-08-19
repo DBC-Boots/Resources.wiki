@@ -1,7 +1,7 @@
 ## [[Home]]
 ### [[Job Searching]]
 
-* [Job Postings](Jobs-Postings)
+* [Job Research](Jobs-Research)
 * [Finding The Right Employer](Jobs-Finding-The-Right-Employer)
 * [Success Stories](Jobs-Success-Stories)
 * [Negotiations](Jobs-Negotiations)
