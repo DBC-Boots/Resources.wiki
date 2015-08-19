@@ -50,7 +50,7 @@ anything you can imagine!
 ### Design Guidelines
 
 * [Google's Material Design](https://www.google.com/design/spec/material-design/introduction.html)
-* BEM, or Block Element Modifier. A convention to naming your classes and ids. Here's [CSS-Trick's intro](https://css-tricks.com/bem-101/). There's also an [official looking website](https://en.bem.info/) that describes it in more detail.
+* **BEM**, or Block Element Modifier. A convention to naming your classes and ids. Here's [CSS-Trick's intro](https://css-tricks.com/bem-101/). There's also an [official looking website](https://en.bem.info/) that describes it in more detail.
 
 ## SVG
 
