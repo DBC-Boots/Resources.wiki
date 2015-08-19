@@ -38,3 +38,7 @@ This is a section dedicated to conference speaking, suggestions of conferences y
 * [Talks For Every Javascript Developer](https://www.youtube.com/playlist?list=PLseEp7p6Ewia6RT5Ngz8yk-t-jAZvA-8N)
 * [CascadiaFest 2015](https://www.youtube.com/playlist?list=PLLiioAbFTbKNpjG_yNpNfhAmQ9KsxFzX7)
 * [jQueryConf SF 2015](https://www.youtube.com/playlist?list=PL0bvP7Hupz0SCXeklgEj0wlzVc7bAuZlw)
+* [XOXO](http://2015.xoxofest.com/) - While not developer focused, it's important to look at the end users. This conference is for the creative types who use the Internet to make and give things.
+  * [XOXO 2012](https://www.youtube.com/playlist?list=PLCbA9r6ecYWUiad0vPYp9OJaQjvCzS5JK)
+  * [XOXO 2013](https://www.youtube.com/playlist?list=PLCbA9r6ecYWVODF5qW9kntPS8UP5azmTr)
+  * [XOXO 2014](https://www.youtube.com/playlist?list=PLCbA9r6ecYWUhf2EuEs9eoLT2Dc1yjiGh) - From [Jeremy Wong](https://twitter.com/jermspeaks), "Unbeknownst to me, I watched [Erin McKean's talk about Wordnik](https://www.youtube.com/watch?v=_sQjc3KFuAQ&index=9&list=PLCbA9r6ecYWUhf2EuEs9eoLT2Dc1yjiGh) right before I was hired at her company."
