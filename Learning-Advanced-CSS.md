@@ -5,6 +5,9 @@
 ## Browser Support
 * [Can I Use](http://caniuse.com/) is the place to find out which browsers supports specific CSS features
 
+## Live Plays
+* [Codepen](http://codepen.io/) - The folks who brought you CSS-Tricks, Chris Coyier, Alex Vasquez, and Tim Sabat, created Codepen, an easy way to live demo your code without the hassle of set-up.
+
 ## CSS preprocessors
 
 ### [Sass](http://sass-lang.com/)
@@ -12,7 +15,8 @@
 #### Sass Libraries
 
 * [Compass](http://compass-style.org/)
-* [Bourbon](http://bourbon.io/)
+* [Bourbon](http://bourbon.io/) - Sass Mixins Library
+* [Scut](https://davidtheclark.github.io/scut/) - Scut is a Sass Utilities Library
 
 ### [Less.js](http://lesscss.org/)
 
