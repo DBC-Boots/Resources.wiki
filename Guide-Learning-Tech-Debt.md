@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Guide for All Developers]] ▸ **Technical Debt**
+> [Wiki](Home) ▸ [Guide for All Developers](Guide-for-All-Developers) ▸ **Technical Debt**
 
 # Technical Debt
 
