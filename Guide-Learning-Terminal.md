@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Guide for All Developers]] ▸ **Upgrading Your Terminal**
+> [Wiki](Home) ▸ [Guide for All Developers](Guide-for-All-Developers) ▸ **Upgrading Your Terminal**
 
 # Upgrading Your Terminal
 
