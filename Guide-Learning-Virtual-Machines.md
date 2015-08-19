@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Guide for All Developers]] ▸ **Virtual Machines**
+> [Wiki](Home) ▸ [Guide for All Developers](Guide-for-All-Developers) ▸ **Virtual Machines**
 
 # Virtual Machines (VM)
 
