@@ -29,3 +29,7 @@ That said, you're probably not prepared enough yet, so the second thing is **pra
 # Conferences
 
 This is a section dedicated to conference speaking, suggestions of conferences you should try to attend, and inspirational videos. Most of this section is thanks to [Chiu-Ki Chan](https://twitter.com/chiuki) and [Cate Huston](https://twitter.com/catehstn) who run the weekly newsletter [Technically Speaking](http://tinyletter.com/techspeak), which I talked about in the section above.
+
+* From the Inspiration section of [Technically Speaking's August 4th, 2015 edition](http://tinyletter.com/techspeak/letters/technically-speaking-august-4-2015)
+
+> Keila Banks gave the inspiration keynote “Undefinable Me” at OSCON. People may see her as a 13-year-old girl from inner city Los Angeles, but she is so much more than that. We love how she kept asking “Have you redefined me yet?” throughout her talk. Public speaking is great for that: To change discourse by challenging stereotypes. African American means uneducated? Girl means not techy? Not so fast. [watch it](https://www.youtube.com/watch?v=xkTcSoQ-q5Q), [tweet it](https://twitter.com/home?status=Watch%20Keila%20Banks%27%20inspirational%20keynote%20%22Undefinable%20Me%22%20http://bit.ly/1MxJfpC%20via%20%40techspeakdigest).
