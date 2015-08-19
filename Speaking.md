@@ -42,3 +42,8 @@ This is a section dedicated to conference speaking, suggestions of conferences y
   * [XOXO 2012](https://www.youtube.com/playlist?list=PLCbA9r6ecYWUiad0vPYp9OJaQjvCzS5JK)
   * [XOXO 2013](https://www.youtube.com/playlist?list=PLCbA9r6ecYWVODF5qW9kntPS8UP5azmTr)
   * [XOXO 2014](https://www.youtube.com/playlist?list=PLCbA9r6ecYWUhf2EuEs9eoLT2Dc1yjiGh) - From [Jeremy Wong](https://twitter.com/jermspeaks), "Unbeknownst to me, I watched [Erin McKean's talk about Wordnik](https://www.youtube.com/watch?v=_sQjc3KFuAQ&index=9&list=PLCbA9r6ecYWUhf2EuEs9eoLT2Dc1yjiGh) right before I was hired at her company."
+
+# Unconference
+
+[http://www.unconference.net/](Unconference Main Page)
+Section is `WIP`
