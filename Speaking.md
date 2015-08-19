@@ -25,3 +25,7 @@ That said, you're probably not prepared enough yet, so the second thing is **pra
 * [Deck.js](https://github.com/imakewebthings/deck.js) - One shortcoming of PowerPoint is that it's hard to share it in the browser. You have to download the presentation and open it before you can look at the slides. And that's assuming you have PowerPoint installed. Deck.js makes beautiful presentations in the browser that you can immediately share after you give the presentation.
 * [Google Slides](https://www.google.com/slides/) - Part of the Google Drive set of tools for making presentations. 
 * [Prezi](https://prezi.com/) - Zoom in and out of one big presentation image. The default animation of zoom in and out makes for a different pace than PowerPoint. I'm not a personal fan of Prezi, but I do like its effort to stand out away from PowerPoint.
+
+# Conferences
+
+This is a section dedicated to conference speaking, suggestions of conferences you should try to attend, and inspirational videos. Most of this section is thanks to [Chiu-Ki Chan](https://twitter.com/chiuki) and [Cate Huston](https://twitter.com/catehstn) who run the weekly newsletter [Technically Speaking](http://tinyletter.com/techspeak), which I talked about in the section above.
