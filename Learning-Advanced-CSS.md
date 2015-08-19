@@ -12,6 +12,8 @@
 
 ### [Sass](http://sass-lang.com/)
 
+* [My Favorite Sass Tools](http://www.sitepoint.com/my-favorite-sass-tools/) - A collection of great CSS tools
+
 #### Sass Libraries
 
 * [Compass](http://compass-style.org/)
@@ -48,6 +50,7 @@ anything you can imagine!
 ### Design Guidelines
 
 * [Google's Material Design](https://www.google.com/design/spec/material-design/introduction.html)
+* BEM, or Block Element Modifier. A convention to naming your classes and ids. Here's [CSS-Trick's intro](https://css-tricks.com/bem-101/). There's also an [official looking website](https://en.bem.info/) that describes it in more detail.
 
 ## SVG
 
