@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Learning Another Language]] ▸ **Python**
+> [Wiki](Home) ▸ [Learning Another Language](Learning-Another-Language) ▸ **Python**
 
 # Python Resources 
 
