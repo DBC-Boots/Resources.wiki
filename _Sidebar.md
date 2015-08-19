@@ -28,4 +28,13 @@
 * [C#](Learning-C-Sharp)
 
 ### [[Guide for All Developers]]
+
+* [Upgrade Your Terminal](Guide-Learning-Terminal)
+* [Technical Debt](Guide-Learning-Tech-Debt)
+* [Git Workflow](Guide-Learning-Git-Workflow)
+* [Design by Contract](Guide-Learning-DBC)
+* [OO & OOD](Guide-Learning-OO)
+* [Deep Dive - Algorithms](Guide-Learning-Algorithms)
+* [Virtual Machines](Guide-Learning-Virtual-Machines)
+
 ### [[Code of Conduct]]
