@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Job Research**
+> [Wiki](Home) ▸ [Job Searching](Job-Searching) ▸ **Job Research**
 
 # Job Research Links
 
