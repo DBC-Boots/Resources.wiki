@@ -38,6 +38,8 @@ This is a section dedicated to conference speaking, suggestions of conferences y
 
 * While we're at it, here's [the rest of the videos from OSCON 2015](https://www.youtube.com/playlist?list=PL055Epbe6d5YhDchEvY3O4nIuSLYyrx7K)
 * [Talks For Every Javascript Developer](https://www.youtube.com/playlist?list=PLseEp7p6Ewia6RT5Ngz8yk-t-jAZvA-8N)
+* [RailsConf](http://railsconf.com/)
+  * [RailsConf 2015](https://www.youtube.com/playlist?list=PLE7tQUdRKcybf82pLlMnPZjAMMMV5DJsK)
 * [CascadiaFest](http://cascadiajs.com/) - An Annual Conference in the Pacific Northwest all about Javascript
   * [CascadiaFest 2012](https://www.youtube.com/playlist?list=PLLiioAbFTbKMtmUbLWDzpUzayRLC5s2NZ)
   * [CascadiaFest 2013](https://www.youtube.com/playlist?list=PLLiioAbFTbKP9CxF9Fu4_NQteU_v9wkA3)
