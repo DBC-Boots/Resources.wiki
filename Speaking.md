@@ -30,6 +30,7 @@ That said, you're probably not prepared enough yet, so the second thing is **pra
 
 * [Ruby Conferences](http://rubyconferences.org/) - Next scheduled Ruby conferences
 * [Technically Speaking](http://tinyletter.com/techspeak) Newsletter also contains one or more upcoming CfP
+* [Lanyrd](http://lanyrd.com/dashboard/) - Shows all upcoming conferences. Filter by topic.
 
 # Conferences
 
