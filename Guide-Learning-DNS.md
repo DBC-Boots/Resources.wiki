@@ -1,2 +1,5 @@
+> [Wiki](Home) ▸ [Guide for All Developers](Guide-for-All-Developers) ▸ **How DNS Works**
 
-* [How DNS Works](https://howdns.works/)
+# How DNS Works
+
+* [How DNS Works](https://howdns.works/) - A Comic about how DNS works
