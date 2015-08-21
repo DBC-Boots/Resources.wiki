@@ -36,5 +36,6 @@
 * [OO & OOD](Guide-Learning-OO)
 * [Deep Dive - Algorithms](Guide-Learning-Algorithms)
 * [Virtual Machines](Guide-Learning-Virtual-Machines)
+* [How DNS Works](Guide-Learning-DNS)
 
 ### [[Code of Conduct]]
