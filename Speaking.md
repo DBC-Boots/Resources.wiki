@@ -26,6 +26,10 @@ That said, you're probably not prepared enough yet, so the second thing is **pra
 * [Google Slides](https://www.google.com/slides/) - Part of the Google Drive set of tools for making presentations. 
 * [Prezi](https://prezi.com/) - Zoom in and out of one big presentation image. The default animation of zoom in and out makes for a different pace than PowerPoint. I'm not a personal fan of Prezi, but I do like its effort to stand out away from PowerPoint.
 
+# Upcoming Conferences and CFP (Call for Proposals)
+
+* [Ruby Conferences](http://rubyconferences.org/) - Next scheduled Ruby conferences
+
 # Conferences
 
 This is a section dedicated to conference speaking, suggestions of conferences you should try to attend, and inspirational videos. Most of this section is thanks to [Chiu-Ki Chan](https://twitter.com/chiuki) and [Cate Huston](https://twitter.com/catehstn) who run the weekly newsletter [Technically Speaking](http://tinyletter.com/techspeak), which I talked about in the section above.
