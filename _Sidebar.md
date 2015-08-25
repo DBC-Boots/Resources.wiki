@@ -37,5 +37,6 @@
 * [Deep Dive - Algorithms](Guide-Learning-Algorithms)
 * [Virtual Machines](Guide-Learning-Virtual-Machines)
 * [How DNS Works](Guide-Learning-DNS)
+* [APIs](Guide-Learning-API)
 
 ### [[Code of Conduct]]
