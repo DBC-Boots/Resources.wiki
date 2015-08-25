@@ -12,17 +12,17 @@ Welcome fellow Node Callbacks. Javascript has come a long way since its introduc
 
 * [NodeJS Learning](https://github.com/sergtitov/NodeJS-Learning)
 * [Joyent NodeJS Resources](https://github.com/joyent/node/wiki/Resources)
-* [Node School](http://nodeschool.io/)
+* [Node School](http://nodeschool.io/) - "Personally recommend the starter courses. I learned piping in a day, and I got a lot out of it. Now I'm prepped to start writing Gulp plugins." -- Jeremy Wong
 
 ## AngularJS
 
 * [AngularJS Learning](https://github.com/jmcunningham/AngularJS-Learning). The motherload of all resources about AngularJS. 
 * [Promises in AngularJS, Explained as a Cartoon](http://andyshora.com/promises-angularjs-explained-as-cartoon.html). [Andy Shora](https://twitter.com/andyshora) uses cartoons to demostrate how promises work in AngularJS (as well as how the $q library handles it in other JS apps).
-* [Jeremt's Angular Boilerplate](https://github.com/jermspeaks/Angular-Boilerplate) - A boilerplate for creating Angular apps. In Development.
+* [Jeremy's Angular Boilerplate](https://github.com/jermspeaks/Angular-Boilerplate) - A boilerplate for creating Angular apps. In Development.
 
 ## EmberJS
 
-`WIP`
+* [Ember CLI](http://www.ember-cli.com/) - Ember's command line tool much like Rails in that it will set-up the entire project for you, including the build system, testing, app serving. Much like [Sails](http://sailsjs.org/) or [Express](http://expressjs.com/) on Node.
 
 ## Meteor
 
