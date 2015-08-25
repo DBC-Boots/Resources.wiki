@@ -22,7 +22,15 @@ Welcome fellow Node Callbacks. Javascript has come a long way since its introduc
 
 ## EmberJS
 
+`WIP`
+
 ## Meteor
+
+`WIP`
+
+## React / Flux
+
+* [Learning React JS](https://gist.github.com/jermspeaks/7e66b3a7515bb96fbc95) - Personal notes from [Jeremy Wong](https://twitter.com/jermspeaks) on learning React JS and Flux Architecture. "My suggestion is you go through tutorials and try to explain each concept on your own. Play with the code in your own test environment and get used to the JSX syntax."
 
 # Javascript Videos
 
