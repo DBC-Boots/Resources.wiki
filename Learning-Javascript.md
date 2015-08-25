@@ -32,7 +32,7 @@ Welcome fellow Node Callbacks. Javascript has come a long way since its introduc
 
 * [Scotch.io's React Primer Course](https://scotch.io/courses/getting-started-with-facebooks-react-js) - Scotch.io walks you through React, Flux, and three example applications. Good for beginners to React.
 * [Learning React JS](https://gist.github.com/jermspeaks/7e66b3a7515bb96fbc95) - Personal notes from [Jeremy Wong](https://twitter.com/jermspeaks) on learning React JS and Flux Architecture. "My suggestion is you go through tutorials and try to explain each concept on your own. Play with the code in your own test environment and get used to the JSX syntax."
-* [On D3, React, and a little bit of Flux](https://medium.com/@sxywu/on-d3-react-and-a-little-bit-of-flux-88a226f328f3) - [Shirley Wu](https://twitter.com/shirleyxywu) goes through her 6 month React side project on Medium and some of the things she's learned while playing with React and Flux. If you're interested in utilizing D3 in a React app, this is a must read.
+* [On D3, React, and a little bit of Flux](https://medium.com/@sxywu/on-d3-react-and-a-little-bit-of-flux-88a226f328f3) - [Shirley Wu](https://twitter.com/shirleyxywu) walks through her 6 month React side project on Medium and some of the things she's learned while playing with React and Flux. If you're interested in utilizing D3 in a React app, this is a must read.
 
 # Javascript Videos
 
