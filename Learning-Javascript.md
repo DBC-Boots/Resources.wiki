@@ -34,6 +34,22 @@ Welcome fellow Node Callbacks. Javascript has come a long way since its introduc
 * [Learning React JS](https://gist.github.com/jermspeaks/7e66b3a7515bb96fbc95) - Personal notes from [Jeremy Wong](https://twitter.com/jermspeaks) on learning React JS and Flux Architecture. "My suggestion is you go through tutorials and try to explain each concept on your own. Play with the code in your own test environment and get used to the JSX syntax."
 * [On D3, React, and a little bit of Flux](https://medium.com/@sxywu/on-d3-react-and-a-little-bit-of-flux-88a226f328f3) - [Shirley Wu](https://twitter.com/shirleyxywu) walks through her 6 month React side project on Medium and some of the things she's learned while playing with React and Flux. If you're interested in utilizing D3 in a React app, this is a must read.
 
+## Javascript Tooling
+
+Thanks to the [Book of Modern frontend Tooling](http://tooling.github.io/book-of-modern-frontend-tooling/), I'm going to split this section into three parts: generators, build systems, and dependency management.
+
+### Generators
+
+`WIP`
+
+### Build Systems
+
+`WIP`
+
+### Dependency Management
+
+`WIP`
+
 # Javascript Videos
 
 * [Talks For Every Javascript Developer curated by Angelina Fabbro](https://www.youtube.com/playlist?list=PLseEp7p6Ewia6RT5Ngz8yk-t-jAZvA-8N). A great playlist of Javascript videos on Youtube for anyone starting out as a Javascript developer. Goes over components of Javascript Frameworks, DNS basics, Definition of an Event Loop, Testing, Optimization, Hash Functions, and much more. If none of those topics are remotely familiar to you, watch the videos now!
