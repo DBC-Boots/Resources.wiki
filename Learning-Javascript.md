@@ -46,9 +46,14 @@ Thanks to the [Book of Modern frontend Tooling](http://tooling.github.io/book-of
 
 ### Build Systems
 
-* Grunt
-* Brunch
-* Gulp
+* [Grunt](http://gruntjs.com/)
+* [Brunch](http://brunch.io/)
+* [Gulp](http://gulpjs.com/)
+* [Broccoli](http://broccolijs.com/)
+
+There are a ton more that I could put here. But as the tooling is becoming more refined, a clear winner may rise to the top. The problem with Front-end Development is many of these projects may fall out of vogue like the snap of my fingers. Think [Adobe Flash Player](https://get.adobe.com/flashplayer/otherversions/) and [Actionscript](http://www.adobe.com/devnet/actionscript.html). The jobs for Actionscript developers deminished to nearly nil. Know that this list above may very well change by 2016.
+
+If you're interested in the next-gen build systems, watch this talk by [James Kyle](https://twitter.com/thejameskyle) called ["Compiling Javascript"](https://www.youtube.com/watch?v=Ku3AWp_-Qzs) at jQuerySF 2015. You may need an introduction to [Abstract Syntax Tree](https://en.wikipedia.org/wiki/Abstract_syntax_tree) to understand what the implications of the next generation build tools are. Or better yet, if you only want to learn about the Javascript Syntax Tree, watch Ariya Hidayat & Mike Sherovtalk's on [Javascript Syntax Tree Demystified](https://www.youtube.com/watch?v=954lRqSI_Ro).
 
 ### Dependency Management
 
