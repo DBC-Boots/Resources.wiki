@@ -36,19 +36,25 @@ Welcome fellow Node Callbacks. Javascript has come a long way since its introduc
 
 ## Javascript Tooling
 
-Thanks to the [Book of Modern frontend Tooling](http://tooling.github.io/book-of-modern-frontend-tooling/), I'm going to split this section into three parts: generators, build systems, and dependency management.
+Thanks to the [Book of Modern frontend Tooling](http://tooling.github.io/book-of-modern-frontend-tooling/), I'm going to split this section into three parts: scaffolds, build systems, and dependency management. If you haven't checked out the book, it's a collaborative effort by the folks behind these projects to talk about the tooling that exists for building your Javascript project.
 
-### Generators
+### Scaffolds
 
-`WIP`
+* Yeoman
+* Brunch
+* Loom
 
 ### Build Systems
 
-`WIP`
+* Grunt
+* Brunch
+* Gulp
 
 ### Dependency Management
 
-`WIP`
+* NPM / Browserify
+* Bower
+* Webpack
 
 # Javascript Videos
 
