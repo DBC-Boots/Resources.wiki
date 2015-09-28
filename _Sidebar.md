@@ -38,5 +38,6 @@
 * [Virtual Machines](Guide-Learning-Virtual-Machines)
 * [How DNS Works](Guide-Learning-DNS)
 * [APIs](Guide-Learning-API)
+* [Logging](Guide-Learning-Logging)
 
 ### [[Code of Conduct]]
