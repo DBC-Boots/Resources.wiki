@@ -11,6 +11,7 @@ That said, you're probably not prepared enough yet, so the second thing is **pra
 ## Newsletters
 * [Technically Speaking](http://tinyletter.com/techspeak) ([Twitter](https://twitter.com/techspeakdigest)) is a weekly email subscription (via Tinyletter) by [Chiu-Ki Chan](https://twitter.com/chiuki) and [Cate Huston](https://twitter.com/catehstn). The weekly newsletter highlights upcoming conference call for proposal deadlines as well as a link round-up of the week's speaking articles written by actual speakers.
 * [The Weekly CFP](http://theweeklycfp.com/)
+
 > The Weekly CFP is exactly what it sounds like. A free, weekly email with all the latest Call for Proposals. We'll highlight our favorites, note what's new and what's closing, and perhaps even include some tips.
 Thanks to [Lauren Scott](https://twitter.com/devdame) for the link.
 
