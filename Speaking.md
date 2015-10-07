@@ -13,6 +13,7 @@ That said, you're probably not prepared enough yet, so the second thing is **pra
 * [The Weekly CFP](http://theweeklycfp.com/)
 
 > The Weekly CFP is exactly what it sounds like. A free, weekly email with all the latest Call for Proposals. We'll highlight our favorites, note what's new and what's closing, and perhaps even include some tips.
+
 Thanks to [Lauren Scott](https://twitter.com/devdame) for the link.
 
 ## Blog Posts
