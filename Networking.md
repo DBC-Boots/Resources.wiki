@@ -12,15 +12,9 @@ For all other purposes, this is your section.
 
 `WIP` - Some tips about going to meetups
 
-# Conferences
+## Conferences
 
 This is a section dedicated to conference speaking, suggestions of conferences you should try to attend, and inspirational videos. Most of this section is thanks to [Chiu-Ki Chan](https://twitter.com/chiuki) and [Cate Huston](https://twitter.com/catehstn) who run the weekly newsletter [Technically Speaking](http://tinyletter.com/techspeak), which I talked about in the section above.
-
-## Upcoming Conferences and CfP (Call for Proposals)
-
-* [Ruby Conferences](http://rubyconferences.org/) - Next scheduled Ruby conferences
-* [Technically Speaking](http://tinyletter.com/techspeak) Newsletter also contains one or more upcoming CfP
-* [Lanyrd](http://lanyrd.com/dashboard/) - Shows all upcoming conferences. Filter by topic.
 
 * From the Inspiration section of [Technically Speaking's August 4th, 2015 edition](http://tinyletter.com/techspeak/letters/technically-speaking-august-4-2015)
 
@@ -45,6 +39,12 @@ This is a section dedicated to conference speaking, suggestions of conferences y
   * [XOXO 2013](https://www.youtube.com/playlist?list=PLCbA9r6ecYWVODF5qW9kntPS8UP5azmTr)
   * [XOXO 2014](https://www.youtube.com/playlist?list=PLCbA9r6ecYWUhf2EuEs9eoLT2Dc1yjiGh) - From [Jeremy Wong](https://twitter.com/jermspeaks), "Unbeknownst to me, I watched [Erin McKean's talk about Wordnik](https://www.youtube.com/watch?v=_sQjc3KFuAQ&index=9&list=PLCbA9r6ecYWUhf2EuEs9eoLT2Dc1yjiGh) right before I was hired at her company."
 
+
+### Upcoming Conferences and CfP (Call for Proposals)
+
+* [Ruby Conferences](http://rubyconferences.org/) - Next scheduled Ruby conferences
+* [Technically Speaking](http://tinyletter.com/techspeak) Newsletter also contains one or more upcoming CfP
+* [Lanyrd](http://lanyrd.com/dashboard/) - Shows all upcoming conferences. Filter by topic.
 ### Unconference
 
 [http://www.unconference.net/](Unconference Main Page)
