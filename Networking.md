@@ -4,6 +4,10 @@ For finding a job, refer to [[Job Searching]] section if this is pertaining to f
 
 For all other purposes, this is your section.
 
+# Table of Contents
+
+1. [Recruiters](#recruiters)
+
 ## Recruiters
 
 `WIP` - This will be a section about how to talk (and not talk) to recruiters.
