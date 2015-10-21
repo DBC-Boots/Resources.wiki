@@ -9,6 +9,7 @@ For all other purposes, this is your section.
 1. [Recruiters](#recruiters)
 1. [Meetups](#meetups)
 1. [Conferences](#conferences)
+1. [Hackathons](#hackathons)
 1. [Managing Connections](#managing-connections)
 1. [Resources](#resources)
 
