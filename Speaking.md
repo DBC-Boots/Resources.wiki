@@ -30,6 +30,10 @@ Thanks to [Lauren Scott](https://twitter.com/devdame) for the link.
 * [Google Slides](https://www.google.com/slides/) - Part of the Google Drive set of tools for making presentations. 
 * [Prezi](https://prezi.com/) - Zoom in and out of one big presentation image. The default animation of zoom in and out makes for a different pace than PowerPoint. I'm not a personal fan of Prezi, but I do like its effort to stand out away from PowerPoint.
 
+# Conferences
+
+Moved this section over to [Networking](Networking#conferences).
+
 # Tips
 
 **Don't write out your whole speech**. I think the most boring talk is one where someone writes out their speech on a Powerpoint and lazily reads off the slides word by word. A professor of mine did that, and I slept through most of the class. It doesn't engage the audience and if you're reading from the slide, it most likely means you're not facing the audience, unless you have a teleprompter.
