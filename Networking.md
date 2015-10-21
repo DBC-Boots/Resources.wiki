@@ -7,6 +7,10 @@ For all other purposes, this is your section.
 # Table of Contents
 
 1. [Recruiters](#recruiters)
+1. [Meetups](#meetups)
+1. [Conferences](#conferences)
+1. [Managing Connections](#managing-connections)
+1. [Resources](#resources)
 
 ## Recruiters
 
@@ -78,3 +82,4 @@ A.k.a "The Hustle". It's the art of really making meaningful connections with th
 ### Books
 
 * [How to Win Friends & Influence People](http://www.amazon.com/How-Win-Friends-Influence-People/dp/0671027034) - The old Dale Carnegie classic. Still very applicable today as it was over half a century ago. Most seem very common sense, and it is, but worth re-visiting time and again.
+*
