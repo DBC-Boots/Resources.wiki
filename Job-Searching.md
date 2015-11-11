@@ -20,4 +20,5 @@ You'll find most links for job searching under `Job Research`. There are a numbe
     * [San Francisco](Jobs-SFBayArea-SF)
     * [Silicon Valley](Jobs-SFBayArea-SV)
   * **Chicago**
+  * **Austin, TX**
   * **NYC**
