@@ -20,7 +20,6 @@ Some sections have been moved. You should be able to find them on their own repo
 * [Dev Interviews](Dev-Interviews)
 * [Networking](Networking)
 * [Mentorships](Mentorships)
-* [Guide for All Developers](Guide-for-All-Developers)
 * [Code of Conduct](Code-of-Conduct)
 
 ## Introduction
