@@ -24,18 +24,4 @@
 ### [[Dev Interviews]]
 ### [[Networking]]
 ### [[Mentorships]]
-
-### [[Guide for All Developers]]
-
-* [Upgrade Your Terminal](Guide-Learning-Terminal)
-* [Technical Debt](Guide-Learning-Tech-Debt)
-* [Git Workflow](Guide-Learning-Git-Workflow)
-* [Design by Contract](Guide-Learning-DBC)
-* [OO & OOD](Guide-Learning-OO)
-* [Deep Dive - Algorithms](Guide-Learning-Algorithms)
-* [Virtual Machines](Guide-Learning-Virtual-Machines)
-* [How DNS Works](Guide-Learning-DNS)
-* [APIs](Guide-Learning-API)
-* [Logging](Guide-Learning-Logging)
-
 ### [[Code of Conduct]]
