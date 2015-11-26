@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [Job Searching](Job-Searching) ▸ [Locations](Jobs-Locations) ▸ **Chicago**
+> [Wiki](Home) ▸ [Locations](Jobs-Locations) ▸ **Chicago**
 
 ## Resources
 
