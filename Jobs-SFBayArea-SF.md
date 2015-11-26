@@ -1,6 +1,6 @@
 > [Wiki](Home) ▸ [Locations](Jobs-Locations) ▸ **San Francisco**
 
-# San Francisco
+Including San Francisco, East Bay, & Peninsula
 
 ## Resources
 
