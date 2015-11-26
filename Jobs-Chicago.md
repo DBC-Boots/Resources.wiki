@@ -18,3 +18,5 @@
   - [Chicago Women Devs Hack Night](http://www.meetup.com/WomanDevelopers/)
   - [Project Euler Sprint](http://www.meetup.com/Project-Euler-Sprint/) (last Thursday)
   - [Write/Speak/Code Work Night](http://www.meetup.com/WriteSpeakCode-Chicago/) (4th Thursday)
+
+You can find all of the events on the [Devbootcamp Calendar](https://calendar.google.com/calendar/embed?src=devbootcamp.com_3t7sqtcfo3uol2gj0o60r36r7g@group.calendar.google.com&ctz=America/Chicago).
