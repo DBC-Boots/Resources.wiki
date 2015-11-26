@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[Job Searching]] ▸ [Locations](Jobs-Locations) ▸ **San Francisco**
+> [Wiki](Home) ▸ [Job Searching](Job-Searching) ▸ [Locations](Jobs-Locations) ▸ **San Francisco**
 
 # San Francisco
 
