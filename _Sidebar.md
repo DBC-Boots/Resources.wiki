@@ -17,7 +17,6 @@
 * [**Denver**](Jobs-Denver)
 
 ### [[Finding Your Niche]]
-### [[Hiring]]
 ### [[Work]]
 ### [[Speaking]]
 ### [[Organizing Meetups]]
