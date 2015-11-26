@@ -10,3 +10,4 @@ You live here, but have you worked here before? Here's the inside scoop of place
 * [**Silicon Valley**](Jobs-SFBayArea-SV)
 * [**Los Angeles**](Jobs-LA)
 * [**Denver**](Jobs-Denver)
+* [**San Diego**](Jobs-SanDiego)
