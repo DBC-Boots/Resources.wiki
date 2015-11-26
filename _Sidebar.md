@@ -7,13 +7,14 @@
 * [Negotiations](Jobs-Negotiations)
 * [Cold Outreach](Jobs-Cold-Outreach)
 * [Leveraging Social Networks](Jobs-Leveraging-Social-Networks)
-* [Locations](Jobs-Locations)
-  * [**San Francisco**](Jobs-SFBayArea-SF)
-  * [**Chicago**](Jobs-Chicago)
-  * [**NYC**](Jobs-NYC)
-  * [**Silicon Valley**](Jobs-SFBayArea-SV)
-  * [**Los Angeles**](Jobs-LA)
-  * [**Denver**](Jobs-Denver)
+
+### [Locations](Jobs-Locations)
+* [**San Francisco**](Jobs-SFBayArea-SF)
+* [**Chicago**](Jobs-Chicago)
+* [**NYC**](Jobs-NYC)
+* [**Silicon Valley**](Jobs-SFBayArea-SV)
+* [**Los Angeles**](Jobs-LA)
+* [**Denver**](Jobs-Denver)
 
 ### [[Finding Your Niche]]
 ### [[Hiring]]
