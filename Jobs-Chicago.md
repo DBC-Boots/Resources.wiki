@@ -9,7 +9,7 @@
 *From the weekly alumni newsletter*
 
 - Tuesday
-  - [Geekfest](http://www.meetup.com/Geekfest/)
+  - [Geekfest](http://www.meetup.com/Geekfest/) @ Groupon HQ, Noon
   - [Chi Hack Night](http://chihacknight.org/)
   - 7am Code & Coffee (w/ [Peter Harkins](https://twitter.com/pushcx) @ [Starbucks on Chicago Ave & Franklin Ave](http://www.starbucks.com/store/15839/us/chicago-franklin/750-north-franklin-street-chicago-il-606546263))
 - Wednesday
