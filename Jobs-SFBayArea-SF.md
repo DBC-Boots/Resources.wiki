@@ -2,4 +2,10 @@
 
 # San Francisco
 
-`WIP`
+## Resources
+
+* [Angel List SF](https://angel.co/san-francisco/jobs)
+
+## Recurring Events
+
+`TBA` - If you're a SF alumni, please add the recurring events here
