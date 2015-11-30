@@ -14,7 +14,7 @@ You live here, but have you worked here before? Here's the inside scoop of place
 
 ## Choosing A Destination
 
-A very common question post DBC grads ask is where they can move to and pick up work. Here's a DBC Facebook page thread concerning this issue.
+A very common question post DBC grads ask is where they can move to and pick up work. Here's a [DBC Facebook page thread](https://www.facebook.com/groups/devbootcamp/permalink/1006850289335933/) concerning this issue.
 
 Pamela Guerrero asks,
 
