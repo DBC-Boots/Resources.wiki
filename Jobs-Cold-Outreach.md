@@ -34,7 +34,7 @@ Here's a quick thread from the Slack channel:
 > they are motivated to hire people
 > sending cold emails is an exercise in detachment it’s very zen buddhist
 > if you get a response yay
-> if not ¯\_(ツ)_/¯
+> if not  ¯\_(ツ)_/¯
 
 > **tonyta** [9:10 AM] 
 > Doing something silly like @chrisdelauder recommended totally works. It shows you to be more human. If they tweet or have an interesting github, reference that or play around with their projects. (Prob less relevant if the company is super corporate or uptight)
