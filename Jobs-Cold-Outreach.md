@@ -39,3 +39,8 @@ Here's a quick thread from the Slack channel:
 > **tonyta** [9:10 AM] 
 > Doing something silly like @chrisdelauder recommended totally works. It shows you to be more human. If they tweet or have an interesting github, reference that or play around with their projects. (Prob less relevant if the company is super corporate or uptight)
 > :+1:
+
+> laurenscott [11:34 AM] 
+>Assume that everyone is busy but nice . Most people are.  Imagine what you, as a busy but nice person, would want to hear.
+> I get a fair amount of cold emails from people. The ones I’m the most enthusiastic about talking with are people who seem 1. genuine, 2. focused (they have a clear idea of what they want to talk with me about), and 3. not entitled
+> The most off-putting thing is people who feel as if they are owed your time. Avoid that like the plague. Keep it brief, humble, and passionate.
