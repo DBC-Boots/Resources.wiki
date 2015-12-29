@@ -7,8 +7,11 @@
 From the Slack channel, here's an annotated chat:
 
 @jayquigley asks the following:
-> What are some tips from your experience for writing successful cold emails to people? [Specifically, cold emails pertaining to] job hunting.  [I'm] looking to make connections at the companies to which I’m applying or in which I’m most interested.
-> Every tip page I find online suggests I should try to ‘add value’ for the other person if possible.  In general, I’m not sure of a way to do this besides giving them the sense they’re helping someone.  Maybe that’s all I need.  Maybe I’m overthinking this.
+**What are some tips from your experience for writing successful cold emails to people?**
+
+Specifically, cold emails pertaining to job hunting.  I'm looking to make connections at the companies to which I’m applying or in which I’m most interested.
+
+Every tip page I find online suggests I should try to ‘add value’ for the other person if possible.  In general, I’m not sure of a way to do this besides giving them the sense they’re helping someone.  Maybe that’s all I need.  Maybe I’m overthinking this.
 
 Here are some of the responses.
 From @chrisdelauder
