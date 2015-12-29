@@ -45,5 +45,10 @@ From @tonyta
 
 From @laurenscott
 >Assume that everyone is busy but nice . Most people are.  Imagine what you, as a busy but nice person, would want to hear.
-> I get a fair amount of cold emails from people. The ones I’m the most enthusiastic about talking with are people who seem 1. genuine, 2. focused (they have a clear idea of what they want to talk with me about), and 3. not entitled
+> I get a fair amount of cold emails from people. The ones I’m the most enthusiastic about talking with are people who seem
+
+1. genuine
+1. focused (they have a clear idea of what they want to talk with me about), and 
+1. not entitled
+
 > The most off-putting thing is people who feel as if they are owed your time. Avoid that like the plague. Keep it brief, humble, and passionate.
