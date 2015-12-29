@@ -22,12 +22,15 @@ From @justaboutjeff
 > Get a quick “sure nice to meet you” response out of the way first
 > And if you’re looking to talk with a hiring manager or engineering manager, I usually check to see if they’re on twitter first and send them that first “open to talking?” message via tweet
 > Then they can reply with their email address if you can’t locate it otherwise
-> but ya **TL;DR** keep it brief, introduce yourself, get to the point quickly
+
+> **TL;DR** keep it brief, introduce yourself, get to the point quickly
+
 > If they have a job posting online, tell them you want to discuss it 
 > They are motivated to hire people.
 > sending cold emails is an exercise in detachment it’s very zen buddhist
 > if you get a response yay
 > if not  ¯\_(ツ)_/¯
+
 
 From @tonyta
 > Doing something silly like @chrisdelauder recommended totally works. It shows you to be more human. If they tweet or have an interesting github, reference that or play around with their projects. (Prob less relevant if the company is super corporate or uptight)
