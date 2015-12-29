@@ -4,16 +4,20 @@
 
 ## FAQ
 
-From the Slack channel, here's an annotated chat:
+### Writing a Successful Cold Email
 
-@jayquigley asks the following:
-**What are some tips from your experience for writing successful cold emails to people?**
+#### Question
+
+From the general Slack channel, @jayquigley asks, "**What are some tips from your experience for writing successful cold emails to people?**"
+
+#### Question Details
 
 Specifically, cold emails pertaining to job hunting.  I'm looking to make connections at the companies to which I’m applying or in which I’m most interested.
 
 Every tip page I find online suggests I should try to ‘add value’ for the other person if possible.  In general, I’m not sure of a way to do this besides giving them the sense they’re helping someone.  Maybe that’s all I need.  Maybe I’m overthinking this.
 
-Here are some of the responses.
+#### Responses
+
 From @chrisdelauder
 > I put puppy pictures of my beagle inline. In all seriousness, it significantly increased my response rate.
 
