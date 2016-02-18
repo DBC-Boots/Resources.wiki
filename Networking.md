@@ -88,6 +88,10 @@ A.k.a "The Hustle". It's the art of really making meaningful connections with th
 
 ## Resources
 
+### Blogs
+
+* [When you don't know anyone at a start-up you want to work at](http://shane.engineer/blog/how-to-get-hired-at-a-startup-when-you-don-t-know-anyone)
+
 ### Books
 
 * [How to Win Friends & Influence People](http://www.amazon.com/How-Win-Friends-Influence-People/dp/0671027034) - The old Dale Carnegie classic. Still very applicable today as it was over half a century ago. Most seem very common sense, and it is, but worth re-visiting time and again.
